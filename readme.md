@@ -1,8 +1,9 @@
-# Welcome to the CIM 643 wiki!
+# Welcome to CIM 643 wiki!
 
 I will post here all the project's documentation for CIM643 Designing Innovation
 
 ## Project 1
+#### Instructions:
 Assuming the role of a designer, your objective for this assignment is work in small teams to research and analyze existing “social” networks and related products/features and to propose the design of a new system (or new feature to an existing system) to: 
 * enhance an existing community;
 * enhance social interactions; 
