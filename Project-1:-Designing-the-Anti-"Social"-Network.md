@@ -38,7 +38,7 @@ We are working on identifying our solution; however, possible solutions before r
 In class we brainstorm about our stakeholders and possible solutions: 
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Stakeholders%20brainstorm%201.jpg)
 
-After the concept mapping, we met by Google Hangout to identify our possible stakeholder and who could intervies each of them. A list of our stakeholders is in our team Google Drive.
+After the concept mapping, we met by Google Hangout to identify our possible stakeholders and who could interview each of them. A list of our stakeholders is in our team Google Drive.
 
 
 #### Planning interviews
