@@ -48,10 +48,11 @@ After the concept mapping, we met by Google Hangout to identify our possible sta
 
 ![General questions](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Questions%20for%20everyone%20google%20docs.JPG)
 
+![Sample individual questions](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Individual%20questions%20Google%20docs.JPG)
 
 
 #### User Interviews and Observations
-
+Working here... 👨‍🏭 
 
 
 
