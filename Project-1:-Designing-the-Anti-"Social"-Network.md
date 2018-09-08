@@ -46,7 +46,7 @@ After the concept mapping, we met by Google Hangout to identify our possible sta
 * Each of us will interview at least 3 of our stakeholders.
 * We have proposed some questions that we will use in our interviews. These questions are also posted in our team Google drive and we have organized them by a set of questions that everyone should ask and a few that are different for each stakeholder.
 
-
+![General questions](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Questions%20for%20everyone%20google%20docs.JPG)
 
 
 
