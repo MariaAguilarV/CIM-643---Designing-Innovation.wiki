@@ -10,6 +10,6 @@ Assuming the role of a designer, your objective for this assignment is work in s
 * create a new community; and/or 
 * enhance “how people weave together within communities and wider society as a whole” (CHI 2019 SDC)
 
-[Project 1](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Readme)
+[Project 1](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-1:-Designing-the-Anti-%22Social%22-Network)
 
 
