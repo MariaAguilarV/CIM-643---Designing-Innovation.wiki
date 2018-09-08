@@ -9,7 +9,7 @@ This week, I met with Deb to brainstorm about some communities and topics that w
 
  
 In class, we applied techniques as concept mapping and clustering to identify different communities. Then, we made small groups to work collaboratively on our first design project about the community of our preference.
-Three other students and I were interested on healthy food, that is why we joined to work on our project about **Food deserts** 
+Three other students and I were interested on healthy food, that is why we joined to work on our project about **Food deserts**.
 
 ## Team: Name TBD 
 * Maria Aguilar
@@ -22,11 +22,10 @@ Three other students and I were interested on healthy food, that is why we joine
 Food deserts are defined as parts of the country vapid of fresh fruit, vegetables, and other healthful whole foods, usually found in impoverished areas. This is largely due to a lack of grocery stores, farmers' markets, and healthy food providers.
 In this project, we will not try to find a solution for food deserts, the main purpose of the project is **bring communities together**. We want to build a solution that will connect the right people with the affected communities and allow them to access a healthy diet.
  
-
 ### Objective
 Our intended audience are people who live in food deserts in US and our main goal is to connect them with the right people in order to give them access to a healthy diet.
 
-We are working on identifying our solution; however, possible solutions before research are: 
+👷 We are working on identifying our solution; however, possible solutions before research are: 
 
 * Cooking Classes
 * Moving Farmer’s Markets
@@ -52,7 +51,7 @@ After the concept mapping, we met by Google Hangout to identify our possible sta
 
 
 #### User Interviews and Observations
-Working here... 👨‍🏭 
+Working here... 👷  
 
 
 
