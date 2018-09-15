@@ -4,13 +4,15 @@
 * #### Week 1: 
 **Designing Innovation, the first class:** We identified different interests and communities where we belong or would like to belong. It was a great idea to meet each other as it was our first class in the [MFA in Interactive Media](http://com.miami.edu/interactive-media-mfa), but it also was the intro to the first project about connecting communities.
 
-![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/First%20class%20Brainstorm.png)
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/First%20class%20Brainstorm.png" width="700" height="700" />
+</p>
 
 * #### Week 2:
 This week, Deb and I met to brainstorm about some communities and topics that we could work on for this project. Some of them were: International students, Photographers, healthy food and quality of life of elderly people. 
 
 In class, we applied techniques as concept mapping and clustering to identify different communities. Then, we made small groups to work collaboratively on our first design project about the community of our preference.
-Three other students and I were interested on healthy food, that is why we joined to work on our project about **Food deserts**.
+Deb, I and two other students more were interested on healthy food, that is why we joined to work on our project about **Food deserts**.
 
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Affinity%20clustering.jpg)
 
@@ -42,43 +44,81 @@ Our intended audience are people who live in food deserts in US and our main goa
 ### 4.1 Stakeholders
 In class we did some brainstorming about our stakeholders and possible solutions, as seen below: 
 
-![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Stakeholders%20brainstorm%201.jpg)
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Stakeholders%20brainstorm%201.jpg" width="500" height="600" />
+</p>
 
 After class, we met by Google Hangout to stablish our stakeholders and who will interview each of us. The list of our stakeholders is in our Team Google drive.
 
-![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Stakeholders%20interviews.jpg)
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Stakeholders%20interviews.jpg" width="700" height="700" />
+</p>
 
 ### 4.2 Planning interviews
 * Each of us will interview at least 3 of our stakeholders.
 * We decided to organize our interviews by proposing a set of general questions to ask everyone and then proposing some questions we could use in each of our interviews according to the interviewee's expertise. 
 
 **Questions everyone must ask**
-* * What is a food desert?
-* * How do you think food access impacts one’s health?
-* * What do you think is missing to help address food deserts (e.g. already have mobile food trucks, food stands, etc.)
-* * How does your job or your volunteer work help to address the food desert issue?
-* * Who or what organizations are successful in addressing food deserts? How are they accomplishing it?
-* * What is the biggest change that you would like to see within your community, in order to help eliminate food deserts? 
-* * What kind of cultural barriers exist to addressing food deserts?
-* * How can social media and technology play a larger role in raising awareness of food deserts? 
+* What is a food desert?
+* How do you think food access impacts one’s health?
+* What do you think is missing to help address food deserts (e.g. already have mobile food trucks, food stands, etc.)
+* How does your job or your volunteer work help to address the food desert issue?
+* Who or what organizations are successful in addressing food deserts? How are they accomplishing it?
+* What is the biggest change that you would like to see within your community, in order to help eliminate food deserts? 
+* What kind of cultural barriers exist to addressing food deserts?
+* How can social media and technology play a larger role in raising awareness of food deserts? 
 
 **In my case:**
 
-* * For pediatrician:
-* * * Do you have patients who live in food deserts? 
-* * * What common diseases do they have? Are these diseases directly related to unhealthy diet? Does other family member suffer from the same diseases as children?
-* * * Who are the main source of health education (parents, school, friends) ? How would you help your patients to engage  in health education?
+* For pediatrician:
+    * Do you have patients who live in food deserts? 
+    * What common diseases do they have? Are these diseases directly related to unhealthy diet? Does other family member suffer from the same diseases as children?
+    * Who are the main source of health education (parents, school, friends) ? How would you help your patients to engage  in health education?
 
-* * For Registered Dietitian:
+* For Registered Dietitian:
 
-* * * How does the diet of someone live in a food desert affect their overall wellbeing and health?
-* * * What are the factors that contribute to dietary behaviour at a household or ‘family’ level?
-* * * How would you help someone change their lifestyle habits who has lived in a food desert?
-
-
-
+    * How does the diet of someone live in a food desert affect their overall wellbeing and health?
+    * What are the factors that contribute to dietary behaviour at a household or ‘family’ level?
+    * How would you help someone change their lifestyle habits who has lived in a food desert?
 
 ### 4.3 User Interviews and Observations
+We planned a field trip to Legion Park Farmer's Market to meet Art Friedlich and Jeannie Necessary from [Urban Oasis Project](http://www.urbanoasisproject.org/), and we also met Roger Horne from [Cerasee Farm](https://nationswell.com/cerasee-farm-inner-city-garden/), a project of Urban Greenworks. Urban Oasis and Urban Greenworks are Miami - based non profit that seek to bring healthy food to communities. It was great to talk to them as we could have a far understanding of what are the issues of food deserts and, in general, problems of accesibility to healthy food. 
+
+Below is a picture taken from Deb's instagram from our work! 📸 
+
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/InstagramPost-LegionPark-FarmersMarket-090818.png" width="900" height="550" />
+</p>
+
+In addition to these interesting conversations, I interviewd two more people. I used the interview template from [LUMA](https://www.luma-institute.com/) to sort my questions and answers.
+
+* #### Claudia Aguilar:
+    **Pediatrics Resident at Jackson Memorial Hospital**
+
+    **Degree in Public Health and Health Management**
+
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/LUMA%20Template%20-%20Claudia%20Aguilar.jpg" width="400" height="500" />
+</p>
+
+Claudia has patients from different backgrounds from low income to excellent socio economic status and she gave me a general perspective about health awareness. 
+What I learned from this interview is that the main source of education in health is the family because children are direct reflex of the familiar habits when talking about nutrition. Before this interview, I thought that one of the main sources could be schools; however, Claudia told me that Obama’s government had made many improvements in the supplies of food and caloric content for breakfasts/lunch at schools. Although there were made huge changes, kids still prefer pizza and hamburgers rather than vegetables or beans. Why is that? Because food education comes from house, if parents eat healthy, then children will eat healthy too. This lead us to believe that we should focus on create habits on parents, then they will show their kids to eat healthy and they will reproduce in the future with their own families.  
+
+Claudia also gave me a web page that she likes as a resource for families that are interested in improve the nutritions of their children: [choosemyplate.org](https://www.choosemyplate.gov/)
+
+Another surprising topic that Claudia talked a little bit about is organic food. It was surprising for me because she told me that there are no studies that demonstrate that organic food is more nutritious than conventional food and sometimes it is as twice the price of a normal food. This is important to consider because sometimes people have misunderstandings about this topic and think that eat healthy means eat organic food. 
+
+* #### Daniela Safina:
+    **Pediatric Nutritionist at Jackson Memorial Hospital**
+
+I have to important highlights from Daniela’s interview:
+
+She talked about the accuracy of information about nutritionism. She thinks that social media has a huge impact on health awareness; however she believes that this information has to be regulated or supervised because sometimes people give some wrong information and could cause health diseases in the future. She is going to send me the web pages that she likes to use as a resource for their patients. 
+
+She also talked about organic food. She confirmed what Claudia said about organic food not being more nutritious than conventional food. She also told me about the [dirty dozen](https://www.cbsnews.com/news/strawberries-top-2018-dirty-dozen-list-fruits-vegetables-pesticides-environmental-working-group/), which is a list of twelve fruits and vegetables based on pesticide contamination. Products from this list are recommended to buy organic, however, she does not insist too much on this with her patients because it does not mean that the organic version are more nutritive. "Outside researchers point out that overall pesticide chemical residues found on these fruits and vegetables are far below what has been scientifically deemed tolerable for human consumption,  and according to federal safety standards they do not pose a health risk."
+
+## 5. Modeling
+### 5.1 Personas
 Working here... 👷  
 
 
