@@ -1,5 +1,15 @@
 # Project 1: Designing the Anti "Social" Network
 
+[1. Identifying the community](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-1:-Designing-the-Anti-%22Social%22-Network#1-identifying-the-community)
+
+[2. Purpose](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-1:-Designing-the-Anti-%22Social%22-Network#2-purpose)
+
+[3. Objective](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-1:-Designing-the-Anti-%22Social%22-Network#3-objective)
+
+[4. Research](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-1:-Designing-the-Anti-%22Social%22-Network#4-research)
+
+[5. Modeling](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-1:-Designing-the-Anti-%22Social%22-Network#5-modeling)
+
 ## 1. Identifying the community
 * #### Week 1: 
 **Designing Innovation, the first class:** We identified different interests and communities where we belong or would like to belong. It was a great idea to meet each other as it was our first class in the [MFA in Interactive Media](http://com.miami.edu/interactive-media-mfa), but it also was the intro to the first project about connecting communities.
