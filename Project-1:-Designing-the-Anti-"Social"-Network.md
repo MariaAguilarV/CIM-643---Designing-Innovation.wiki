@@ -87,7 +87,7 @@ We planned a field trip to Legion Park Farmer's Market to meet Art Friedlich and
 Below is a picture taken from Deb's instagram from our work! 📸 
 
 <p align="center">
-<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/InstagramPost-LegionPark-FarmersMarket-090818.png" width="900" height="550" />
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/InstagramPost-LegionPark-FarmersMarket-090818.png" width="850" height="500" />
 </p>
 
 In addition to these interesting conversations, I interviewd two more people. I used the interview template from [LUMA](https://www.luma-institute.com/) to sort my questions and answers.
@@ -118,8 +118,21 @@ She talked about the accuracy of information about nutritionism. She thinks that
 She also talked about organic food. She confirmed what Claudia said about organic food not being more nutritious than conventional food. She also told me about the [dirty dozen](https://www.cbsnews.com/news/strawberries-top-2018-dirty-dozen-list-fruits-vegetables-pesticides-environmental-working-group/), which is a list of twelve fruits and vegetables based on pesticide contamination. Products from this list are recommended to buy organic, however, she does not insist too much on this with her patients because it does not mean that the organic version are more nutritive. "Outside researchers point out that overall pesticide chemical residues found on these fruits and vegetables are far below what has been scientifically deemed tolerable for human consumption,  and according to federal safety standards they do not pose a health risk."
 
 ## 5. Modeling
+In class, we applied the technique **Empathy Mappping**, a collaborative tool that helped us to gain a deeper insight into our users. 
+We identified 3 empathy maps:
+
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/41856015_291215708149089_5129177964973391872_n.jpg" width="600" height="600" />
+</p>
+
 ### 5.1 Personas
-Working here... 👷  
+Based on our empathy maps,  we developed 3 Personas that would represent our targeted audience:
+
+* Patrick, the University Professor: Developed by Mackenzie
+* Anna, the Urban farmer: Developed by Deb
+* Ashley, the 12 years old kid: Developed by me.
+
+![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Persona%2012%20years%20ols%20kid%20-%20Maria.png)
 
 
 
