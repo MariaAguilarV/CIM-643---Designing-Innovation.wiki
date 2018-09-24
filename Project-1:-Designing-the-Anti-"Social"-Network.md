@@ -10,6 +10,8 @@
 
 [5. Modeling](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-1:-Designing-the-Anti-%22Social%22-Network#5-modeling)
 
+[6. Requirement Definition](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-1:-Designing-the-Anti-%22Social%22-Network#6-requirements-definition)
+
 ## 1. Identifying the community
 * #### Week 1: 
 **Designing Innovation, the first class:** We identified different interests and communities where we belong or would like to belong. It was a great idea to meet each other as it was our first class in the [MFA in Interactive Media](http://com.miami.edu/interactive-media-mfa), but it also was the intro to the first project about connecting communities.
@@ -154,9 +156,9 @@ When we started working on the scenarios, we realized that we had to make some c
  ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Updated%20personas.jpg)
 
 ### 5.2 Concept Map 
-The proposed solution is a Kit, which we have called the "Education Kitchen" Kit, which will be a set of different educational materials for school teacher to give to their students. SOme of the material that the kit will contain are:
+The proposed solution is a Kit, which we have called the "Education Kitchen" Kit, which will be a set of different educational materials for school teacher to give to their students. Some of the material that the kit will contain are:
 
-* Activity book: Several activity book to give the students. THey will contain fun information about helath literacy and will be complemented with life experiences as going to the farm. It will also contain special images to be scaned by an Ipad and see relevant information about fresh food using Augmented Reality. 
+* Activity book: Several activity book to give the students. THey will contain fun information about helath literacy and will be complemented with life experiences as going to the farm. It will also contain special images to be scaned by smart devices and see relevant information about fresh food using Augmented Reality. 
 
 * Seeds: Teachers will be able to give seed to their students to take home and start growing their own garden.
 
@@ -173,5 +175,8 @@ Before developing the scenarios, we decided to make some changes of the personas
 We have developed 3 scenarios for each of the personas stated. 
 
 1. 👷 Mackenzie is working on the scenario for Patrick, the school teacher.
-2. Deb has developed a scenario for Anna, the urban farmer in which she receives the visit of school students and 
-3. 
+2. Deb has developed a scenario for Anna, the urban farmer. In this scenario Anna receives the visit of school students and she shares with them all the different types of food she grows plus fun facts about how food gets to the store. Anna gives their teacher an **Education Kitchen kit**. This version has an activity book, seeds, mini planters, recipes. She informs the teacher that there is an interactive layer to the activity book for use with a smartphone. As a bonus, Anna gives the teacher a basket of various foods.
+
+3. I have developed a scenario for Ashley, the student. In this scenario Ashley and her classmates visit a farm and when they go back to the school they are very curious about growing food. Anna receives an activity book that the teacher pulls out from his **Education Kitchen kit**, where she fills some information about her experience at the farm and completes puzzles about vegetables. Then, Anna asks the teacher what is an eggplant and after painting a draw of an eggplant, the teacher scans the image with an Ipad and shows the students a projected image of an eggplant with relevant information about places where it grows and health benefits. 
+
+![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/IMG_20180924_0002.jpg)
