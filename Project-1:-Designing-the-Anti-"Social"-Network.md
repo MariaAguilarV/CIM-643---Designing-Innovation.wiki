@@ -138,12 +138,40 @@ We identified 3 empathy maps:
 ### 5.1 Personas
 Based on our empathy maps,  we developed 3 Personas that would represent our targeted audience:
 
-* Patrick, the University Professor: Developed by Mackenzie
-* Anna, the Urban farmer: Developed by Deb
-* Ashley, the 12 years old kid: Developed by me.
+1. Patrick, the University Professor: Developed by Mackenzie
+2. Anna, the Urban farmer: Developed by Deb
+3. Ashley, the 12 years old kid: Developed by me.
 
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Persona%2012%20years%20ols%20kid%20-%20Maria.png)
 
+When we started working on the scenarios, we realized that we had to make some changes to our personas in order to fit them into our concept map, thus, below is the updated version of each persona:
 
+1. Patrick became a School Teacher, with a Bachelors in Education and MM in English, his goals are helping students become more informed about fresh food and its accesibility, and influencing others to improve their own daily eating habits.
+2. Anna kept as a Urban Farmen whose goals are increasing "health literacy to be more holistic, not just food, and organizing a collective of like-minded individuals for greater influence and progress of healthy life.
 
+3. Ashley kept as a 12 years old kid, who doesn't understand the importance of eating healthy, however, as part of a school project, she got very curious about growing fresh food. 
 
+ ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Updated%20personas.jpg)
+
+### 5.2 Concept Map 
+The proposed solution is a Kit, which we have called the "Education Kitchen" Kit, which will be a set of different educational materials for school teacher to give to their students. SOme of the material that the kit will contain are:
+
+* Activity book: Several activity book to give the students. THey will contain fun information about helath literacy and will be complemented with life experiences as going to the farm. It will also contain special images to be scaned by an Ipad and see relevant information about fresh food using Augmented Reality. 
+
+* Seeds: Teachers will be able to give seed to their students to take home and start growing their own garden.
+
+* Recipes: It will also containt easy recipes for kids to cook their own meels at home using what they know about fresh and healthy food. 
+
+👷 Working here
+
+## 6. Requirements Definition
+We have developed Scenarios about the ideal user experiences to explain how our product fits into each of our persona's life and environment, and how it helps them achieve their goals. 
+
+### 6.1 User Scenarios
+Before developing the scenarios, we decided to make some changes of the personas that me had to adapt them to the concept idea of the product that we will propose (See 5.1 Personas section for the updated personas). 
+
+We have developed 3 scenarios for each of the personas stated. 
+
+1. 👷 Mackenzie is working on the scenario for Patrick, the school teacher.
+2. Deb has developed a scenario for Anna, the urban farmer in which she receives the visit of school students and 
+3. 
