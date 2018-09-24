@@ -164,6 +164,8 @@ The proposed solution is a Kit, which we have called the "Education Kitchen" Kit
 
 * Recipes: It will also containt easy recipes for kids to cook their own meels at home using what they know about fresh and healthy food. 
 
+![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/EducationKitchen.jpg)
+
 👷 Working here
 
 ## 6. Requirements Definition
