@@ -121,7 +121,7 @@ We planned a field trip to Legion Park Farmer's Market to meet Art Friedlich and
 Below is a picture taken from Deb's instagram from our work! 📸 
 
 <p align="center">
-<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/InstagramPost-LegionPark-FarmersMarket-090818.png" width="850" height="500" />
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/InstagramPost-LegionPark-FarmersMarket-090818.png" width="700" height="400" />
 </p>
 
 In addition to these interesting conversations, I interviewd two more people. I used the interview template from [LUMA](https://www.luma-institute.com/) to sort my questions and answers.
@@ -279,3 +279,44 @@ The diagram below shows the general concept of the proposed solution, named “E
 <p align="center">
 <img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Education%20Kitchen%20key%20functionality.png" width="600" height="400" />
 </p>
+
+## 7. Design Framework
+### 7.1 User flows
+Below is the user flow for "Education Kitchen". The large version could be found in the group design documentation.
+![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/User%20flow.jpg)
+
+### 7.2 Visual Mockups
+Laura and Deb made a wonderful job designing the mockups for our conceptual solution! Below are the mockups of Education Kitchen's elements:
+
+* Box
+* Activity Book
+* Seeds
+* Poster 
+
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Visual%20Mockups%20-%20Education%20Kitchen.png"/>
+</p>
+
+### 7.3 Interactive Mockups
+"Education Kitchen" includes an optional complimentary app for an Augmented Reality experience. We believe that this is a very powerful feature that levels up our solution bringing an innovative way of engage students, teachers and parents. The diagram below shows a proposed flow for this experience.
+
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/AR%20experience%20flow.png"/>
+</p>
+
+Laura also developed an interactive prototype to get an idea of how the native Augmented Reality app would work with the activity book. Below are some screen images of the app. In addition, [here](https://cl.ly/6c389558ef63) is a video of the interactive prototype.
+
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Prototype%20app%20AR%20Education%20Kitchen.jpg"/>
+</p>
+
+### 7.4 Feedback about Initial Prototype (User “Testing”)
+* In class, we received feedaback from other group. They found our solution pretty well designed and they understood the idea very fast, they did not need to ask us additional questions, which we think is important because it means that we have addresed our solution in a good way.
+
+* Professor Lien also liked our solution, she suggested us to include an image of the recipe in the activity book and finally she thought it would be important to test our prototype with at least a real stakeholder. 
+
+* Later, in the same class, we presented our solution to a guest, Professor Clay, who gave us helpful feedback and left us thinking in many other ideas to enhance our solution. On the tech side (AR), Clay spoke about “unlockable items”, he encouraged us to think about how the AR aspects could be more than nutrition information; something really special and it could tie into a website layer as well; an opportunity to educate at a global scale from a local level. His ideas for a journal or “pen pal” concept was interesting and one to seriously consider moving forward.
+
+Education Kitchen overall was well-received. Ideally we would have been able to connect with at least one of our stakeholders to present and offer them a chance to give us feedback directly as well as use the AR app prototype. In the near future, we hope to accomplish this after implementing additional feedback we received.
+
+[Here](https://docs.google.com/presentation/d/1b7sYV8OwVOQDDO8cb5vpy_bCH_FilZr1tBDf_OHptaI/edit?usp=sharing) is the larger view of the revised activity book.
