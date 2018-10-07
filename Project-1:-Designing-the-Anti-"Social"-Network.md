@@ -12,6 +12,8 @@
 
 [6. Requirement Definition](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-1:-Designing-the-Anti-%22Social%22-Network#6-requirements-definition)
 
+[7. Design Framework]()
+
 ## 1. Identifying the community
 * #### Week 1: 
 **Designing Innovation, the first class:** We identified different interests and communities where we belong or would like to belong. It was a great idea to meet each other as it was our first class in the [MFA in Interactive Media](http://com.miami.edu/interactive-media-mfa), but it also was the intro to the first project about connecting communities.
@@ -37,19 +39,39 @@ Deb, I and two other students more were interested on healthy food, that is why 
 * Mackenzie Miller
 * Laura Mackenzie
 
-#### Project: Food deserts
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Team%20picture%20fresh%20food%204.jpg" width="600" height="600" />
+</p>
+
 ## 2. Purpose
-Food deserts are defined as parts of the country vapid of fresh fruit, vegetables, and other healthful whole foods, usually found in impoverished areas. This is largely due to a lack of grocery stores, farmers' markets, and healthy food providers.
-The main purpose of the project is **bring communities together**. We want to build a solution that will connect the right people with the affected communities and allow them to access a healthy diet. In this project, we will not try to find a solution for food deserts,
- 
+When defining the purpose, we should keep in mind the following instruction:
+> Your purpose should be something your team feel is foundational and constant for the project. Everything else might shift, but the purpose should not change.
+
+It took me some time to differentiate between the project's purpose and objective. However, with the instruction above, the ideas became more clear:
+
+The main purpose of the project is **bring communities together**. We want to design a system that covers the spectrum
+of health for populations. People have different relationships with food, even for upper middle income households. Food choices and decisions may not be “healthy” regardless of income or proximity to healthy food.  
+
 ## 3. Objective
+When defining the objective, we should keep in mind the following instruction:
+> The key problem you are trying to address with your design including its intended audience. Identify the scope of the project.
+
+**[Initial approach]:** Food deserts are defined as parts of the country vapid of fresh fruit, vegetables, and other healthful whole foods, usually found in impoverished areas. This is largely due to a lack of grocery stores, farmers' markets, and healthy food providers. 
 Our intended audience are people who live in food deserts in US and our main goal is to connect them with the right people in order to give them access to a healthy diet.
 
-👷 We are working on identifying our solution; however, possible solutions before research are: 
+Possible solutions before research are: 
 
 * Cooking Classes
 * Moving Farmer’s Markets
 * Urban Gardens
+
+**[Updated approach]:** For teachers, public health specialists, and non-profit organizations whose mission is to educate and assist primarily underserved populations to  learn about the health benefits of fresh fruits and vegetables, our solution will provide them with an affordable innovative intervention targeted to connect with children through activities designed to spark conversations and interest in healthy food choices at home.
+
+The main goals for this project include:
+* Offer an accessible and affordable solution
+* Address some of the challenges such as cultural barriers and technology barriers often not addressed by other interventions (farmer food trucks, apps to teach about health literacy, etc.)
+* Offer flexibility to address the local and regional differences across a state or a country (e.g. Florida vs. Wisconsin vs. Oregon)
+* Design a solution that creates an energized global community of food literacy advocates and excitement about fresh produce (modified per feedback after initial prototype) as well as the importance of supporting local farmers and food gardens.
 
 ## 4. Research
 
