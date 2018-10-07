@@ -12,7 +12,7 @@
 
 [6. Requirements Definition](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-1:-Designing-the-Anti-%22Social%22-Network#6-requirements-definition)
 
-[7. Design Framework]()
+[7. Design Framework](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-1:-Designing-the-Anti-%22Social%22-Network#7-design-framework)
 
 ## 1. Identifying the community
 * #### Week 1: 
@@ -320,3 +320,9 @@ Laura also developed an interactive prototype to get an idea of how the native A
 Education Kitchen overall was well-received. Ideally we would have been able to connect with at least one of our stakeholders to present and offer them a chance to give us feedback directly as well as use the AR app prototype. In the near future, we hope to accomplish this after implementing additional feedback we received.
 
 [Here](https://docs.google.com/presentation/d/1b7sYV8OwVOQDDO8cb5vpy_bCH_FilZr1tBDf_OHptaI/edit?usp=sharing) is the larger view of the revised activity book.
+
+And yes! Our activity book came into life and it had been tested by these little cuties! 
+
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Activity%20book%20-%20testers.JPG"/>
+</p>
