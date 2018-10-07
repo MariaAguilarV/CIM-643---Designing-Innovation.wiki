@@ -181,6 +181,7 @@ We identified 3 empathy maps:
 </p>
 
 ### 5.1 Personas
+**[Initial approach]**
 Based on our empathy maps,  we developed 3 Personas that would represent our targeted audience:
 
 1. Patrick, the University Professor: Developed by Mackenzie
@@ -189,6 +190,7 @@ Based on our empathy maps,  we developed 3 Personas that would represent our tar
 
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Persona%2012%20years%20ols%20kid%20-%20Maria.png)
 
+**[Updated approach]**
 When we started working on the scenarios, we realized that we had to make some changes to our personas in order to fit them into our concept map, thus, below is the updated version of each persona:
 
 1. Patrick became a School Teacher, with a Bachelors in Education and MM in English, his goals are helping students become more informed about fresh food and its accesibility, and influencing others to improve their own daily eating habits.
@@ -198,7 +200,15 @@ When we started working on the scenarios, we realized that we had to make some c
 
  ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Updated%20personas.jpg)
 
-### 5.2 Concept Map 
+### 5.2 Rose, Thorn, Bud
+In class, we applied the technique **Rose, Thorn, Bud**, an extremely useful tool used for identify positive, negative and potential features to include in our solution based on the previous research about design precedents and competitors. 
+When use this technique, we should keep in mind the following concepts:
+> **a. Rose:** Something that is working well or something positive <br>
+**b. Bud:** An area of opportunity or idea yet to be explored <br>
+**c. Thorn:** Something that isn’t working or something negative <br>
+
+
+### 5.3 Concept Map 
 The proposed solution is a Kit, which we have called the "Education Kitchen" Kit, which will be a set of different educational materials for school teacher to give to their students. Some of the material that the kit will contain are:
 
 * Activity book: Several activity book to give the students. THey will contain fun information about helath literacy and will be complemented with life experiences as going to the farm. It will also contain special images to be scaned by smart devices and see relevant information about fresh food using Augmented Reality. 
@@ -208,8 +218,6 @@ The proposed solution is a Kit, which we have called the "Education Kitchen" Kit
 * Recipes: It will also containt easy recipes for kids to cook their own meels at home using what they know about fresh and healthy food. 
 
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/EducationKitchen.jpg)
-
-👷 Working here
 
 ## 6. Requirements Definition
 We have developed Scenarios about the ideal user experiences to explain how our product fits into each of our persona's life and environment, and how it helps them achieve their goals. 
