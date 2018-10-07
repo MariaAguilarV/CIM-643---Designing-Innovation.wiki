@@ -151,6 +151,27 @@ She talked about the accuracy of information about nutritionism. She thinks that
 
 She also talked about organic food. She confirmed what Claudia said about organic food not being more nutritious than conventional food. She also told me about the [dirty dozen](https://www.cbsnews.com/news/strawberries-top-2018-dirty-dozen-list-fruits-vegetables-pesticides-environmental-working-group/), which is a list of twelve fruits and vegetables based on pesticide contamination. Products from this list are recommended to buy organic, however, she does not insist too much on this with her patients because it does not mean that the organic version are more nutritive. "Outside researchers point out that overall pesticide chemical residues found on these fruits and vegetables are far below what has been scientifically deemed tolerable for human consumption,  and according to federal safety standards they do not pose a health risk."
 
+### 4.4 Summary of research findings
+Our stakeholders come from the following groups:
+* **Experts** (nutritionists, physicians, public health specialists)
+* **Facilitators** (non-profits, community centers, schools)
+* **Community** (affected by interventions — parents, students (youth))
+* **Producers** (of food — grocery stores, farms) 
+
+We’ve learned the following about our stakeholders:
+* The youth in underserved populations are most willing to participate and be the change agents within their communities.
+* Design interventions must be created WITH the community. It is mission critical to the long-term viability of any solution. For example, starting a farmer’s market in a community without the support and trust of the people in the community will never take off or succeed.
+* “Food desert” leaves a bad taste and further discriminates.
+* Organizations who help these communities need to collaborate to address larger goals other than their individual missions.
+* Health literacy is a core issue
+* A holistic approach and view is critical to change; interventions in isolation are not effective.
+
+### 4.5 Design Precedents
+Although the "Design Document Template" given by the Professor in class suggested to fill in the design precedents section first, we did it after the interviews and before moving on to the next stage because we had a broader understand of the problem we wanted to address. 
+
+Below is a brief summary of our design precedents, more details can fe bound in our design group document. 
+![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Design%20precedents.jpg)
+
 ## 5. Modeling
 In class, we applied the technique **Empathy Mappping**, a collaborative tool that helped us to gain a deeper insight into our users. 
 We identified 3 empathy maps:
