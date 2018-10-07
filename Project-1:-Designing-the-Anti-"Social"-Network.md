@@ -207,15 +207,30 @@ When use this technique, we should keep in mind the following concepts:
 **b. Bud:** An area of opportunity or idea yet to be explored <br>
 **c. Thorn:** Something that isn’t working or something negative <br>
 
+Below are the analysis of rewards apps, mealkits, print Graphics & posters visualization, and app games. <br>
+* **a. Rose:** Red post-its
+* **b. Bud:** Yellow post-its
+* **c. Thorn:** Blue post-its
 
-### 5.3 Concept Map 
-The proposed solution is a Kit, which we have called the "Education Kitchen" Kit, which will be a set of different educational materials for school teacher to give to their students. Some of the material that the kit will contain are:
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Ros%2C%20thurn%2C%20bud%20technique.jpg" width="600" height="600" />
+</p>
 
-* Activity book: Several activity book to give the students. THey will contain fun information about helath literacy and will be complemented with life experiences as going to the farm. It will also contain special images to be scaned by smart devices and see relevant information about fresh food using Augmented Reality. 
+### 5.3 Concept Mapping
+The following diagram, made by Deb, shows how our ideas and concepts were interrelated. This map was the base for our proposed solution.
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/FF4%20-%20Concept%20mapping.JPG" width="600" height="450" />
+</p>
+ 
+The proposed solution is a Kit, which we have called the **"Education Kitchen"** Kit, which will be a set of different educational materials for school teacher to give to their students. Some of the material that the kit will contain are:
+
+* Activity book: Several activity book to give the students. They will contain fun information about health literacy and will be complemented with life experiences as going to the farm. It will also contain special images to be scaned by smart devices and see relevant information about fresh food using Augmented Reality. 
 
 * Seeds: Teachers will be able to give seed to their students to take home and start growing their own garden.
 
 * Recipes: It will also containt easy recipes for kids to cook their own meels at home using what they know about fresh and healthy food. 
+
+We used the Concept Poster template from [LUMA](https://www.luma-institute.com/) to present our solution. Below is the poster made by Laura.
 
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/EducationKitchen.jpg)
 
