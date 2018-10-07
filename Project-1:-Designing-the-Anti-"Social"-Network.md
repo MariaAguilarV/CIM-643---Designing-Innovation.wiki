@@ -1,6 +1,6 @@
 # Project 1: Designing the Anti "Social" Network
 
-[Project Overview]()
+[Project Overview](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-1:-Designing-the-Anti-%22Social%22-Network#project-overview)
 
 [1. Identifying the community](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-1:-Designing-the-Anti-%22Social%22-Network#1-identifying-the-community)
 
@@ -17,8 +17,9 @@
 [7. Design Framework](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-1:-Designing-the-Anti-%22Social%22-Network#7-design-framework)
 
 ## Project Overview
-The current project aims to "Design a system to enhance how people weave together within communities and wider society as a whole” (CHI 2019 SDC). In the following sections, I will describe all the stages we have been trough these two first months in the Designing Innovation Class. We were divided in groups to propose and design solutions applying methods of Human Centered Design for looking, understanding and making. All these activities and techniques were based in the Project Planning Kit from [LUMA INSTITUTE](https://www.luma-institute.com/). 
-It is important to mention that, as we were moving forward to each stage of the design, we started to gain deeper understanding of the problem and the context, thus we could narrow our solution. This is why some sections of this document contain two labels: **[initial approach]** and **[updated approach]**, these means that some concepts were refined along the project. A brief summary of this journey could be seen below, since we started to identify the stakeholders until we came up with our solution called "Education Kitchen". 
+The current project aims to "Design a system to enhance how people weave together within communities and wider society as a whole” (CHI 2019 SDC). In the following sections, I will describe all the stages we have been trough these two first months in the Designing Innovation Class. We were divided in groups to propose and design solutions applying methods of Human Centered Design for looking, understanding and making. All these activities and techniques were based in the Project Planning Kit from [LUMA INSTITUTE](https://www.luma-institute.com/). <br>
+<br>
+It is important to mention that, as we were moving forward to each stage of the design, we started to gain deeper understanding of the problem and the context, thus we could narrow our solution. This is why some sections of this document contain two labels: **[initial approach]** and **[updated approach]**, this means that some concepts were refined along the project. A brief summary of this journey could be seen below, since we started to identify the stakeholders until we came up with our solution called "Education Kitchen". 
 <br>
 <p align="center">
 <img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Design%20process%20-%20Education%20Kitchen.png"/>
