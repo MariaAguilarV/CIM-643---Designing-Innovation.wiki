@@ -10,7 +10,7 @@
 
 [5. Modeling](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-1:-Designing-the-Anti-%22Social%22-Network#5-modeling)
 
-[6. Requirement Definition](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-1:-Designing-the-Anti-%22Social%22-Network#6-requirements-definition)
+[6. Requirements Definition](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-1:-Designing-the-Anti-%22Social%22-Network#6-requirements-definition)
 
 [7. Design Framework]()
 
@@ -232,7 +232,9 @@ The proposed solution is a Kit, which we have called the **"Education Kitchen"**
 
 We used the Concept Poster template from [LUMA](https://www.luma-institute.com/) to present our solution. Below is the poster made by Laura.
 
-![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/EducationKitchen.jpg)
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/EducationKitchen.jpg" width="500" height="700" />
+</p>
 
 ## 6. Requirements Definition
 We have developed Scenarios about the ideal user experiences to explain how our product fits into each of our persona's life and environment, and how it helps them achieve their goals. 
@@ -242,9 +244,38 @@ Before developing the scenarios, we decided to make some changes of the personas
 
 We have developed 3 scenarios for each of the personas stated. 
 
-1. 👷 Mackenzie is working on the scenario for Patrick, the school teacher.
+1. Mackenzie has developed a scenario for Patrick, the school teacher. In this scenario Patrick is concerned about the eating habits of his students as they usually talk about fast food for lunch. Patrick gets the school district, cafeteria workers, fellow teachers and even farmers to team up for a new health initiative aimed for kids. This is why he gives each student a kit containing a workbook and starter packs of various seeds and cooking recipes allowing him to lead a guided discussion about the importance of eating healthy and how to accomplish that. 
+
 2. Deb has developed a scenario for Anna, the urban farmer. In this scenario Anna receives the visit of school students and she shares with them all the different types of food she grows plus fun facts about how food gets to the store. Anna gives their teacher an **Education Kitchen kit**. This version has an activity book, seeds, mini planters, recipes. She informs the teacher that there is an interactive layer to the activity book for use with a smartphone. As a bonus, Anna gives the teacher a basket of various foods.
 
 3. I have developed a scenario for Ashley, the student. In this scenario Ashley and her classmates visit a farm and when they go back to the school they are very curious about growing food. Anna receives an activity book that the teacher pulls out from his **Education Kitchen kit**, where she fills some information about her experience at the farm and completes puzzles about vegetables. Then, Anna asks the teacher what is an eggplant and after painting a draw of an eggplant, the teacher scans the image with an Ipad and shows the students a projected image of an eggplant with relevant information about places where it grows and health benefits. 
 
+Below is the scenario that I have made for Ashley. 
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/IMG_20180924_0002.jpg)
+
+### 6.2 Requirements
+|    | Requirement Definition           | 
+| ---|----------------------------------| 
+| 1  | The solution shall address  in a sustained manner the problem of poor eating habits and food choice decisions.| 
+| 2  | The solution will be a carefully curated collection of relevant and updated information about health and food literacy based on trusted sources.|  
+| 3  |The solution shall be easily implemented into teachers’ curriculum and students from middle school. (11 to 13 years old)| 
+| 4  |The solution shall be easily implemented into students’ home life.|
+| 5  |The solution shall work around complex policy level red tape by working directly with community stakeholders.|
+| 6  |The solution shall be inclusive to address cultural and financial barriers to food security and “personalized” per region (U.S.) to address the diversity and differences in food availability, growing seasons, etc.|
+| 7  |The solution shall include technology and non-technology features that engage teachers, students, families, farmers, and ideally the community as a whole.|
+| 8  |The solution shall include non-technology features as activity books for students to take home, recipes, seed with a guide and fun facts about food. The non-technology aspect speaks to the fact that internet access and devices may not be available.|
+| 9  |The non-technology feature (activity book) shall support lifelong learning and skills to promote good health.|
+| 10 |The solution shall include a technology feature as an optional complementary item for the activity book; an enhanced learning “bonus”.|
+| 11 |The technology feature shall be a native app that runs on both mobile and tablet devices. (iOS and Android)|
+| 12 |The technology feature shall include an AR functionality to scan images of fruits and vegetables and show content as:Bigger Image of the fruit/vegetable, Fun facts about the fruit/vegetable, Nutritional information of the fruit/vegetable, Fruit/vegetable anatomy.|
+| 13 |The technology feature (AR functionality) could work in tandem with a website designed to archive and share AR “postcards” globally, acting as a food journal.|
+| 14 |The solution shall include different subscription price options for schools, parents, students and farmers.|
+| 15 |The solution will be affordable to encourage stakeholders to invest and itemize as part of their overall budgets.|
+| 16 |The solution’s overall brand and marketing shall be appealing to resonate with stakeholders.|
+
+### 6.3 Key Functionality
+The diagram below shows the general concept of the proposed solution, named “Education Kitchen”.
+
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Education%20Kitchen%20key%20functionality.png" width="600" height="400" />
+</p>
