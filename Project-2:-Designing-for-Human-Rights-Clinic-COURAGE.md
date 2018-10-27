@@ -1,5 +1,5 @@
 ## Project Overview
-For this project, Professor Lien divided the class into teams of 3-4 students to conduct design thinking and goal directed design  to propose design solutions to further [COURAGE](https://www.law.miami.edu/courage) COURAGE’s  work to “identify good practices and increase accountability” regarding domestic violence and sexual assault, both in the U.S. and globally.
+For this project, Professor Tran divided the class into teams of 3-4 students to conduct design thinking and goal directed design  to propose design solutions to further COURAGE’s  work to “identify good practices and increase accountability” regarding domestic violence and sexual assault, both in the U.S. and globally.
 
  
 
@@ -12,7 +12,7 @@ For this project, Professor Lien divided the class into teams of 3-4 students to
 * Amanda
 
 ## 1. Purpose
-Assuming the role of a designer, we will work in small teams alongside a law student who will be our subject matter expert and key COURAGE stakeholder to become familiar with the complex subject matter of domestic violence and sexual assault. Through this collaboration and design process, the purpose of the project is to propose the design of information systems and other interactive solutions that may assist in **identifying and preventing gender bias in law enforcement responses to domestic violence and sexual assault.**
+Assuming the role of a designer, we will work in small teams alongside a law student who will be our subject matter expert and key [COURAGE](https://www.law.miami.edu/courage) stakeholder to become familiar with the complex subject matter of domestic violence and sexual assault. Through this collaboration and design process, the purpose of the project is to propose the design of information systems and other interactive solutions that may assist in **identifying and preventing gender bias in law enforcement responses to domestic violence and sexual assault.**
 
 ## 2. Objective
 
