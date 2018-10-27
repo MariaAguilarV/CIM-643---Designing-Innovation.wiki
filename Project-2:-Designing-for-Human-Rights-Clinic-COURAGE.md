@@ -21,7 +21,7 @@ Assuming the role of a designer, we will work in small teams alongside a law stu
 ## 3. Research
 
 ### 3.1 Stakeholders
-In class, before meeting our COURAGE team member, we did some brainstorming about our stakeholders and possible solutions, as seen below: 
+In class, before meeting our COURAGE team member, we did some brainstorming about our stakeholders and we got out Stakeholder Mapping diagram, as shown below:
 
 <p align="center">
 <img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Stakeholders%20-%20P2.jpg" width="500" height="600" />
