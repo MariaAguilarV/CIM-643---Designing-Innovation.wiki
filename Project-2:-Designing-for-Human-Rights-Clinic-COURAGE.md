@@ -26,3 +26,11 @@ In class, before meeting our COURAGE team member, we did some brainstorming abou
 <p align="center">
 <img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Stakeholders%20-%20P2.jpg" width="700" height="500" />
 </p>
+
+### 3.2 Interviews and Observation
+
+#### Home Truth: 
+My first impresion about this topic came for Home Truth, a documentary film detailing a domestic violence survivor’s groundbreaking quest for justice that reached the U.S. Supreme Court and an international human rights tribunal. I attended the film screening at University of Miami and also joined a panel discussion featuring the filmmakers, human rights experts, and the survivor-activist herself – Jessica Lenahan.
+Homem Truth [available here](https://www.pbs.org/program/home-truth/) tells the story of Jessica Gonzales, who had experienced every parent’s worst nightmare when her three young daughters were killed after being abducted by their father in violation of a restraining order. Devastated, Jessica filed a lawsuit against the police, claiming they did not adequately enforce her restraining order despite her repeated calls for help that night. Determined to make sure her daughters did not die in vain, Jessica has pursued her case all the way to the U.S. Supreme Court and an international human rights tribunal, seeking to strengthen legal rights for domestic violence victims.
+
+#### Interviews:
