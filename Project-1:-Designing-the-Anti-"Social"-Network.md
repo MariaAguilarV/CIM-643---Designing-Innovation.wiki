@@ -156,7 +156,7 @@ Another surprising topic that Claudia talked a little bit about is organic food.
 * #### Daniela Safina:
     **Pediatric Nutritionist at Jackson Memorial Hospital**
 
-I have to important highlights from Daniela’s interview:
+I have important highlights from Daniela’s interview:
 
 She talked about the accuracy of information about nutritionism. She thinks that social media has a huge impact on health awareness; however she believes that this information has to be regulated or supervised because sometimes people give some wrong information and could cause health diseases in the future. She is going to send me the web pages that she likes to use as a resource for their patients. 
 
