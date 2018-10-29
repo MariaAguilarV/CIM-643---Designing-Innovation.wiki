@@ -6,7 +6,7 @@
 
 [3. Research](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-2:-Designing-for-Human-Rights-Clinic-COURAGE#3-research)
 
-[4. Modeling](hhttps://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-2:-Designing-for-Human-Rights-Clinic-COURAGE#4-modeling)
+[4. Modeling](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-2:-Designing-for-Human-Rights-Clinic-COURAGE#4-modeling)
 
 ## Project Overview
 For this project, Professor Tran divided the class into teams of 3-4 students to conduct design thinking and goal directed design  to propose design solutions to further COURAGE’s  work to “identify good practices and increase accountability” regarding domestic violence and sexual assault, both in the U.S. and globally. 2 teams will be assigned to look at the issue at the local/domestic level and 3 teams will be focused at looking at the issue from a global perspective to understand how the the needs are both similar but also different. In my case, I was assigned to the team focused on Latin America 
