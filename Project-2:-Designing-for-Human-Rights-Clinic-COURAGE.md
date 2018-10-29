@@ -64,7 +64,7 @@ A big case that we learned from Fernando was Maria Da Penha, a case that reached
 
 Some of the successful actions taken in Brazil to prevent  gender violence are the specialized police station for woman, which cares of women entirely and offer doctors, psychologyst and many resources to help victims of domestic violence. These centers are a example of victim centered solutions which should be replicated in many other countries. 
 
-Fernando also told us about the necessity of women to be represented by women, however he also mentioned **intersectionality**, which is a widespread problem that it's worth paying attention. Itesectionality means T> he interconnected nature of social categorizations such as race, class, and gender, regarded as creating overlapping and interdependent systems of discrimination or disadvantage; a theoretical approach based on such a premise. (Oxford Dictionary)
+Fernando also told us about the necessity of women to be represented by women, however he also mentioned **intersectionality**, which is a widespread problem that it's worth paying attention. Itesectionality means > The interconnected nature of social categorizations such as race, class, and gender, regarded as creating overlapping and interdependent systems of discrimination or disadvantage; a theoretical approach based on such a premise. (Oxford Dictionary)
 
 * #### 26-yr-old woman from Colombia:
     
