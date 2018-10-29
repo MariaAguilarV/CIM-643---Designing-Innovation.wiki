@@ -88,7 +88,17 @@ Below are some pictures taken from UM Interactive Instagram! 📷
 
 Some of the tools we used where:
 
-* [IDEO’s Share Inspiring Stories:](http://www.designkit.org/methods/13 ) It consists on sharing inspiring stories with the teammates so that they become part of a collective consciousness. Fernando told us some stories and I also knew some stories about victims from Peru. We wrote short sentences about them in Post-its to start imagining opportunities and solutions.
+* [IDEO’s Share Inspiring Stories:](http://www.designkit.org/methods/13 ) The objective of this technique is sharing inspiring stories with the teammates so that they become part of a collective consciousness. Fernando told us some stories and I also knew some stories about victims from Peru. We wrote short sentences about them in Post-its to start imagining opportunities and solutions.
+
+* [IDEO’s Finding Theme:](http://www.designkit.org/methods/5 )It consists on gathering the team around the Post-its and moving the most compelling, common, and inspiring quotes, stories, or ideas to a new board and sort them into categories. The objective of this technique is identifying themes to help us to create frameworks and design principles. 
+
+The image below shows the result o these techniques: 
+📷 insert a picture here
+
+* [IDEO’s Insight Statements:](http://www.designkit.org/methods/62 ) After sharing inspiring tories and finding themes, we used this technique in order to transform the themes into core insights of our research. Creating succinct sentences are incredibly valuable as they helped us to frame "How Might We" questions and give shape and form to subsequent Brainstorms.
+
+The image below shows the our insight statements: 
+📷 insert a picture here
 
 ## 4. Modeling  
 👷 working here
