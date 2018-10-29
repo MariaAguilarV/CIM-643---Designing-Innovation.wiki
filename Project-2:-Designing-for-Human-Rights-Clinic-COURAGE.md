@@ -68,4 +68,6 @@ Fernando also told us about the necessity of women to be represented by women, h
 > Intersectionality, "The interconnected nature of social categorizations such as race, class, and gender, regarded as creating overlapping and interdependent systems of discrimination or disadvantage; a theoretical approach based on such a premise." (Oxford Dictionary)
 
 * #### 26-yr-old woman from Colombia:
-    
+For confidentiality issues, I will not mention her name. She was born and raised in Colombia and moved to the US to marry her husband. She now lives in Miami and is waiting for her green card paperwork to be processed. She brought to light how Colombia has a very masculine culture, which directly causes how children are raised and how men treat women. She believes that the US has been implementing successful programs that bring awareness to abuse. In Colombia, these programs do not exist, and as a result of this and the culture, men do not see abuse as wrong. She believes that educating the children is the key to changing this repeating cycle. 
+
+## 4. Modeling  
