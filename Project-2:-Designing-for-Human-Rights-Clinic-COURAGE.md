@@ -80,5 +80,15 @@ Fernando also told us about the necessity of women to be represented by women, h
 * #### 26-yr-old woman from Colombia:
 For confidentiality issues, I will not mention her name. She was born and raised in Colombia and moved to the US to marry her husband. She now lives in Miami and is waiting for her green card paperwork to be processed. She brought to light how Colombia has a very masculine culture, which directly causes how children are raised and how men treat women. She believes that the US has been implementing successful programs that bring awareness to abuse. In Colombia, these programs do not exist, and as a result of this and the culture, men do not see abuse as wrong. She believes that educating the children is the key to changing this repeating cycle. 
 
+### 3.3 Design Thinking
+We had a joint class with the UM law students to perform some design thinking activities. 
+Below are some pictures taken from UM Interactive Instagram! 📷 
+
+![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Design%20thinking%20-%20joint%20class.jpg)
+
+Some of the tools we used where:
+
+* [IDEO’s Share Inspiring Stories:](http://www.designkit.org/methods/13 ) It consists on sharing inspiring stories with the teammates so that they become part of a collective consciousness. Fernando told us some stories and I also knew some stories about victims from Peru. We wrote short sentences about them in Post-its to start imagining opportunities and solutions.
+
 ## 4. Modeling  
 👷 working here
