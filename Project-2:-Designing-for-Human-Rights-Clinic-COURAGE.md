@@ -138,6 +138,15 @@ Based on our selected empathy maps, we developed 3 Personas that would represent
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Victim%2C%20future%20advocate%20-Teresa.png)
 
 ### 4.3 Rose, Thorn, Bud
+Amanda, Mackenzie and I met and we decided to apply the technique Rose, Thorn, Bud to analyze existing web pages aimed at 
+giving information for domestic violence victims and how could they would be developed for Latin America. 
+For this method we should keep in mind the following key:
+
+* **a. Rose:** Red post-its
+* **b. Bud:** Yellow post-its
+* **c. Thorn:** Blue post-its
+
+![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Rose%2C%20thorn%2C%20bud%20-%20Project2.jpg)
 
 ### 4.4 Concept Mapping
 👷 working here
