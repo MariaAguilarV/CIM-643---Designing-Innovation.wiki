@@ -161,10 +161,12 @@ We have developed Scenarios about the ideal user experiences to explain how our 
 ### 5.1 User Scenarios 
 We have developed 3 scenarios for each of the personas stated.
 
-1. Mackenzie 
+1. Mackenzie is working on the scenario for the Police Officer 👷 
 
-2. Amanda 
+2. Amanda is working on the scnario for the Advocate 👷 
 
-3. I have developed a scenario for Teresa, the victim. In this scenario Ashley and her classmates visit a farm and when they go back to the school they are very curious about growing food. Anna receives an activity book that the teacher pulls out from his Education Kitchen kit, where she fills some information about her experience at the farm and completes puzzles about vegetables. Then, Anna asks the teacher what is an eggplant and after painting a draw of an eggplant, the teacher scans the image with an Ipad and shows the students a projected image of an eggplant with relevant information about places where it grows and health benefits.
+3. I have developed a scenario for Teresa, the victim. In this scenario Teresa feels helpless and full of doubts about her situation so she decides to look for help in the Internet. Fortunately she finds the COURAGE web page where she starts navigating, sha can change the web page language to spanish and she realizes then that the information given in this portal is useful for her situation. Finally, she finds an option to ask for help where she gets the contact information of different resources (as police stations, advocates, psychologists, etc.) that are near to her location.
 
 Below is the scenario that I have made for Teresa. 
+
+![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Scnario%20victim.jpg)
