@@ -8,6 +8,8 @@
 
 [4. Modeling](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-2:-Designing-for-Human-Rights-Clinic-COURAGE#4-modeling)
 
+[5. Requirements Definition](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-2:-Designing-for-Human-Rights-Clinic-COURAGE#5-requirements-definition)
+
 ## Project Overview
 For this project, Professor Tran divided the class into teams of 3-4 students to conduct design thinking and goal directed design  to propose design solutions to further COURAGE’s  work to “identify good practices and increase accountability” regarding domestic violence and sexual assault, both in the U.S. and globally. 2 teams will be assigned to look at the issue at the local/domestic level and 3 teams will be focused at looking at the issue from a global perspective to understand how the the needs are both similar but also different. In my case, I was assigned to the team focused on Latin America 
 
@@ -129,10 +131,11 @@ We also thought that the following empathy maps, for a police and a victim, made
 ### 4.2 Personas
 Based on our selected empathy maps, we developed 3 Personas that would represent our targeted audience:
 
-1. Patrick, the University Professor: Developed by Mackenzie
-2. Anna, the Urban farmer: Developed by Amanda
-3. Ashley, the 12 years old kid: Developed by me.
+1. Mateo, the Police Officer: Developed by Mackenzie
+2. Annie, the Advocate: Developed by Amanda
+3. Teresa, a Colombian woman that was a victim of domestic violence 10 years ago and now she wants to share her story to help other women like her: Developed by me.
 
+![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Victim%2C%20future%20advocate%20-Teresa.png)
 
 ### 4.3 Rose, Thorn, Bud
 
