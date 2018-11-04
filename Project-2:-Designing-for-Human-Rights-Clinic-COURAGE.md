@@ -92,13 +92,20 @@ Some of the methods we used where:
 
 * [IDEO’s Finding Theme:](http://www.designkit.org/methods/5 )It consists on gathering the team around the Post-its and moving the most compelling, common, and inspiring quotes, stories, or ideas to a new board and sort them into categories. The objective of this technique is identifying themes to help us to create frameworks and design principles. 
 
-The image below shows the result o these techniques: 
+The image below shows the stories we wrote on post-its and then we identified 3 main themes: Politics & Policy, Victim Center Approach and Culture. 
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Sharing%20stories%20-%20Project%202.jpg)
 
-* [IDEO’s Insight Statements:](http://www.designkit.org/methods/62 ) After sharing inspiring stories and finding themes, we decided to use the IDEO's Insight Statements technique in order to transform the themes into core insights of our research. Creating succinct sentences are incredibly valuable as they helped us to frame "How Might We" questions and give shape and form to subsequent Brainstorms.
+* [IDEO’s Insight Statements:](http://www.designkit.org/methods/62 ) After sharing inspiring stories and finding themes, we decided to use the IDEO's Insight Statements technique in order to transform the themes into core insights of our research. According to IDEO, creating succinct sentences are incredibly valuable as they helped us to frame "How Might We" questions and give shape and form to subsequent Brainstorms.
 
-The image below shows our insight statements: 
-📷 insert a picture here
+Our insigh statements are:
+* In what ways might we increase female representation in politics and in higher levels of power while avoiding intersectionality?
+* In what ways can we implement women-based police stations in Latin America so that women feel safe to come forward and seek help and treatment?
+* In what ways will a victim-centered approach  have the most potential for changing the culture? In what ways will media have potential to connect policy and culture?
+* How might we address the need to increase education about violence and abuse in less developed areas?
 
+As this is an impactful project, we joined forces in class and shared ideas to apply the Insight Statements method before starting on the posible solution for each team. The image below shows the statements grouped in the four identified main themes:
+
+![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Insight%20Statements%20Class%20-%20Project%202.jpg)
+ 
 ## 4. Modeling  
 👷 working here
