@@ -115,8 +115,39 @@ Below is a brief summary of our design precedents. More design precedents will b
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Design%20precedents%20v1.0%20-%20Project2.jpg)
  
 ## 4. Modeling  
-In class, we applied the technique Empathy Mappping to gain a deeper insight into our users. As a team, we developed the empathy map of Paul, the policymaker:
+### 4.1 Empathy maps
+In class, we applied the technique Empathy Mappping to gain a deeper insight into our users. As a team, we developed the empathy map of Paul, the Policymaker:
 
 <p align="center">
 <img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/EmpathyMap%20Policymaker%20-%20Project2.jpg" width="500" height="600" />
 </p>
+
+We also thought that the following empathy maps made by other teams in the class would be useful for our solution:
+
+
+### 4.2 Personas
+Based on our selected empathy maps, we developed 3 Personas that would represent our targeted audience:
+
+1. Patrick, the University Professor: Developed by Mackenzie
+2. Anna, the Urban farmer: Developed by Amanda
+3. Ashley, the 12 years old kid: Developed by me.
+
+
+### 4.3 Rose, Thorn, Bud
+
+### 4.4 Concept Mapping
+👷 working here
+
+## 5. Requirements Definition
+We have developed Scenarios about the ideal user experiences to explain how our product fits into each of our persona's life and environment, and how it helps them achieve their goals.
+
+### 5.1 User Scenarios 
+We have developed 3 scenarios for each of the personas stated.
+
+1. Mackenzie 
+
+2. Amanda 
+
+3. I have developed a scenario for Teresa, the victim. In this scenario Ashley and her classmates visit a farm and when they go back to the school they are very curious about growing food. Anna receives an activity book that the teacher pulls out from his Education Kitchen kit, where she fills some information about her experience at the farm and completes puzzles about vegetables. Then, Anna asks the teacher what is an eggplant and after painting a draw of an eggplant, the teacher scans the image with an Ipad and shows the students a projected image of an eggplant with relevant information about places where it grows and health benefits.
+
+Below is the scenario that I have made for Teresa. 
