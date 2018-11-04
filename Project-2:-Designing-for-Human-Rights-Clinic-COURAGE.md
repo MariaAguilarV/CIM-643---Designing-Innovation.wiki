@@ -115,4 +115,8 @@ Below is a brief summary of our design precedents. More design precedents will b
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Design%20precedents%20v1.0%20-%20Project2.jpg)
  
 ## 4. Modeling  
-👷 working here
+In class, we applied the technique Empathy Mappping to gain a deeper insight into our users. As a team, we developed the empathy map of Paul, the policymaker:
+
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/EmpathyMap%20Policymaker%20-%20Project2.jpg" width="500" height="600" />
+</p>
