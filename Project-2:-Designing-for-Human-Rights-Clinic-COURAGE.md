@@ -143,9 +143,9 @@ giving information for domestic violence victims and how could they would be dev
 
 For this method we should keep in mind the following key:
 
-* **a. Rose:** Red post-its
-* **b. Bud:** Yellow post-its
-* **c. Thorn:** Blue post-its
+* **a. Rose:** Red post-its, representing positive ideas.
+* **b. Bud:** Yellow post-its, representing opportunities and potential ideas.
+* **c. Thorn:** Blue post-its, representing negative ideas.
 
 <p align="center">
 <img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Rose%2C%20thorn%2C%20bud%20-%20Project2.jpg" width="400" height="500" />
