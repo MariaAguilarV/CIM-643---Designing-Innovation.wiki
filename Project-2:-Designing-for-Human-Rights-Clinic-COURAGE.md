@@ -108,6 +108,11 @@ Furthermore, as this is an impactful project, we joined forces in class and shar
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Insight%20Statements%20Class%20-%20Project%202.jpg)
 
 According to those themes, after a careful review, my team and I decided to focus on: **How might we buil on (share) existing materials/best practices?** thinking as the posible solution designing a **public platform**. 
+
+### 3.4 Design Precedents
+Below is a brief summary of our design precedents. More design precedents will be added soon as we are working on them:
+
+![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Design%20precedents%20v1.0%20-%20Project2.jpg)
  
 ## 4. Modeling  
 👷 working here
