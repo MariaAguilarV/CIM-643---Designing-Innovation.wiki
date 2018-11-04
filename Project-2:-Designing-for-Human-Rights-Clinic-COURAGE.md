@@ -122,8 +122,9 @@ In class, we applied the technique Empathy Mappping to gain a deeper insight int
 <img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/EmpathyMap%20Policymaker%20-%20Project2.jpg" width="500" height="600" />
 </p>
 
-We also thought that the following empathy maps made by other teams in the class would be useful for our solution:
+We also thought that the following empathy maps, for a police and a victim, made by other teams in the class would be useful for our solution:
 
+![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/EmpathyMaps%20Police%20and%20Victim%20-%20Project%202.jpg)
 
 ### 4.2 Personas
 Based on our selected empathy maps, we developed 3 Personas that would represent our targeted audience:
