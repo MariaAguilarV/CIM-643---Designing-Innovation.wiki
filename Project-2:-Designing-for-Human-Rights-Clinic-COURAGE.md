@@ -180,3 +180,26 @@ We have developed 3 scenarios for each of the personas stated.
 Below is the scenario that I have made for Teresa. 
 
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Scnario%20victim.jpg)
+
+### 5.2 Requirements
+|    | Requirement Definition           | 
+| ---|----------------------------------| 
+| 1  | The solution shall address, in a sustained manner, a way to arrange existing information and organize it to help identifying and  preventing gender bias in law enforcement responses to domestic violence and sexual assault.| 
+| 2  | The solution shall use the current information form COURAGE web page.|  
+| 3  | The solution shall be inclusive to address domestic violence and sexual assault in the U.S. and Latin America.| 
+| 4  | The solution shall show the information organized in three categories related to:
+- Law enforcement
+- Advocates
+- Victims and survivors.|
+| 5  | Aside the three categories mentioned in Requirement 4, the solution shall contain information to be easily founded by any person who doesn’t consider himself or herself belong to any of those three categories.|
+| 6  | The solution shall have the option to change the language. Initially it will have the option to change from English to Spanish, in the future it could include other languages as portuguese.|
+| 7  | The solution shall have an administrator that keeps information updated and translated to all the offered languages.|
+| 8  | The solution shall offer printable resources with relevant information in order to reach communities that lack of technology.|
+| 9  | The solution shall show, in all sections, a hotline or an optional resource to report domestic violence or sexual assault.|
+| 10 | The solution shall maintain a clean and simple aesthetics.|
+| 11 | The solution shall address the problem of domestic violence and sexual assault carefully and use appropriate language.|
+| 12 | The solution shall be accessible from any web browser as Google Chrome, INternet Explorer, Firefox or Safari.|
+| 13 | The solution shall include the information of COURAGE project and current work.|
+| 14 | The solution shall include relevant upcoming events that may help to assist in the problem of domestic violence and sexual assault.|
+| 15 | The solution shall include the DOJ guidance for law enforcement.|
+ 
