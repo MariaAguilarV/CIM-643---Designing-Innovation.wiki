@@ -10,6 +10,9 @@
 
 [5. Requirements Definition](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-2:-Designing-for-Human-Rights-Clinic-COURAGE#5-requirements-definition)
 
+[6. Design Framework]()
+
+
 ## Project Overview
 For this project, Professor Tran divided the class into teams of 3-4 students to conduct design thinking and goal directed design  to propose design solutions to further COURAGE’s  work to “identify good practices and increase accountability” regarding domestic violence and sexual assault, both in the U.S. and globally. 2 teams will be assigned to look at the issue at the local/domestic level and 3 teams will be focused at looking at the issue from a global perspective to understand how the the needs are both similar but also different. In my case, I was assigned to the team focused on Latin America 
 
@@ -28,7 +31,14 @@ For this course assignment, we will employ human centered design (HCD) technique
 Assuming the role of designers, we will work in small teams alongside a law student who will be our subject matter expert and key [COURAGE](https://www.law.miami.edu/courage) (Community Oriented and United Responses to Address Gender Violence and Equality) stakeholder to become familiar with the complex subject matter of domestic violence and sexual assault. Through this collaboration and design process, the purpose of the project is to propose the design of information systems and other interactive solutions that may assist in **identifying and preventing gender bias in law enforcement responses to domestic violence and sexual assault.**
 
 ## 2. Objective
-👷 working here
+For law enforcement, advocates, victims/survivors of domestic violence and sexual assault, or any other group of people who are looking for help, guidance, information or statistics about this topic, our public portal web will provide them with a simple and powerful tool to approach their needs. Different from the current COURAGE web page, our portal web combines the aesthetics with a clean and organized way to show the information to be easily founded by any person who is looking for assistance in identifying, preventing or who is going through a problem of domestic violence and sexual assault. Furthermore, the intention of this solution is to reach countries and regions from US and Latin America, thus it will provide the option to see the information in different languages as well as printable resources to give information to communities that don’t have easy access to technology. 
+
+The main goals for this project are:
+
+* Offer an alternative to the current information from the COURAGE web page and organize and adapt it to be easily understandable by any person.
+* Assist law enforcement, advocates and victims/survivor of domestic violence and sexual assault by having three specific sections to find information concerned to what they need, it will help them to save time and feel comfortable with any situation they may be facing.
+* Offer an accessible solution for people in different regions and countries in US and Latin America.
+* Include a victim centered approach by offering resources as hotlines, police stations, physicians or advocates information according to the location of the victim.
 
 ## 3. Research
 
