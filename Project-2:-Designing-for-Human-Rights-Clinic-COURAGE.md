@@ -187,10 +187,7 @@ Below is the scenario that I have made for Teresa.
 | 1  | The solution shall address, in a sustained manner, a way to arrange existing information and organize it to help identifying and  preventing gender bias in law enforcement responses to domestic violence and sexual assault.| 
 | 2  | The solution shall use the current information form COURAGE web page.|  
 | 3  | The solution shall be inclusive to address domestic violence and sexual assault in the U.S. and Latin America.| 
-| 4  | The solution shall show the information organized in three categories related to:
-- Law enforcement
-- Advocates
-- Victims and survivors.|
+| 4  | The solution shall show the information organized in three categories related to: Law enforcement, Advocates, and Victims and survivors.|
 | 5  | Aside the three categories mentioned in Requirement 4, the solution shall contain information to be easily founded by any person who doesn’t consider himself or herself belong to any of those three categories.|
 | 6  | The solution shall have the option to change the language. Initially it will have the option to change from English to Spanish, in the future it could include other languages as portuguese.|
 | 7  | The solution shall have an administrator that keeps information updated and translated to all the offered languages.|
