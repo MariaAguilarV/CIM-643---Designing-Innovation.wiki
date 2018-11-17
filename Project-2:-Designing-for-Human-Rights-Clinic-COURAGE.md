@@ -10,8 +10,7 @@
 
 [5. Requirements Definition](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-2:-Designing-for-Human-Rights-Clinic-COURAGE#5-requirements-definition)
 
-[6. Design Framework]()
-
+[6. Design Framework](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-2:-Designing-for-Human-Rights-Clinic-COURAGE#5-design-framework)
 
 ## Project Overview
 For this project, Professor Tran divided the class into teams of 3-4 students to conduct design thinking and goal directed design  to propose design solutions to further COURAGE’s  work to “identify good practices and increase accountability” regarding domestic violence and sexual assault, both in the U.S. and globally. 2 teams will be assigned to look at the issue at the local/domestic level and 3 teams will be focused at looking at the issue from a global perspective to understand how the the needs are both similar but also different. In my case, I was assigned to the team focused on Latin America 
@@ -199,4 +198,16 @@ Below is the scenario that I have made for Teresa.
 | 13 | The solution shall include the information of COURAGE project and current work.|
 | 14 | The solution shall include relevant upcoming events that may help to assist in the problem of domestic violence and sexual assault.|
 | 15 | The solution shall include the DOJ guidance for law enforcement.|
- 
+
+### 5.3 Key Functionality 
+The key factors driving our design solution included accessibility and clear information. After completing an audit of design precedents, we felt that a stakeholder visiting the site should be able to quickly access the information they need depending on who they are. For example, a victim, law enforcement or advocate may be looking for information on how to deal with a domestic violence situation and they would all need different resources to get the right information. We found that there was an overwhelming amount of information without a clear way of arriving to the information that you may need. For the user to find what they need efficiently, we decided to make an easy portal to enter the information once they identify who they are (victim/survivor, law enforcement or advocate). In addition, all the information must be available in multiple languages spoken around the world, as well as be up to date/relevant according to your location. To solve this issue, we decided to add a GPS option in order for a victim to know their rights in their area as well as where they can go for help. In addition, if a person quickly wants information without identifying themselves through the portal, we added quick links to important information on the header for all pages. Users should be able to download information as PDF printables in order to easily have this information handy and share it within their community. This website will help victims around the world to get help, law enforcement to follow correct procedures, and advocates to spread awareness on domestic violence.
+
+## 6. Design Framework
+### 6.1 User Flows
+
+### 6.2 Visual Mockups
+
+### 6.3 Interactive Mockups
+
+
+
