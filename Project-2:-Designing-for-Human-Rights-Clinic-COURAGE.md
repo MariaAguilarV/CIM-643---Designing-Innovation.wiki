@@ -170,9 +170,9 @@ We have developed Scenarios about the ideal user experiences to explain how our 
 ### 5.1 User Scenarios 
 We have developed 3 scenarios for each of the personas stated.
 
-1. Mackenzie is working on the scenario for the Police Officer 👷 
+1. Mackenzie developed a scenario for Mateo, a Colombian Police Officer. In this scenario Mateo doesn't have much experience with domestic abuse cases, and when a case about a women beign beated by her husband is assigned to him, he starts looking for resources online. He finds the COURAGE web page where he can learn about Officer responses protocol for victims of domestic violence as well as helpful resources for victims.  
 
-2. Amanda is working on the scnario for the Advocate 👷 
+2. Amanda developed a scenario for Amy, the Advocate. In this scenario, Amy is moving from a favel in Brazil to a wealthier are of Brazil, then she get to know about the Women's Police stations and she wonders how she can get involved in the awareness of domestic violence. She finds the the COURAGE web page where she finds helpful information that can be printed and distributed to areas that lack of technology. 
 
 3. I have developed a scenario for Teresa, the victim. In this scenario Teresa feels helpless and full of doubts about her situation so she decides to look for help in the Internet. Fortunately she finds the COURAGE web page where she starts navigating, sha can change the web page language to spanish and she realizes then that the information given in this portal is useful for her situation. Finally, she finds an option to ask for help where she gets the contact information of different resources (as police stations, advocates, psychologists, etc.) that are near to her location.
 
