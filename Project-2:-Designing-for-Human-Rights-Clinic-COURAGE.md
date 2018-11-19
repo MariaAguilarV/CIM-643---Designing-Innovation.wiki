@@ -121,7 +121,7 @@ Furthermore, as this is an impactful project, we joined forces in class and shar
 According to those themes, after a careful review, my team and I decided to focus on: **How might we buil on (share) existing materials/best practices?** thinking as the posible solution designing a **public platform**. 
 
 ### 3.4 Design Precedents
-Below is a brief summary of our design precedents. More design precedents will be added soon as we are working on them:
+Below is a brief summary of our design precedents. From social campaigns to virtual reality designs, there are solutions aimed at assisting victims of domestic violence and sexaul assault. However there is no one place where you can find compiled information about them. Three of the web pages listed will prove to be useful for creating a solution: the COURAGE web page, UMiami’s It’s On Us web page, and the World Health Organization home page. The COURAGE page contains a lot of really good information; however, it is not well organized which makes it hard to understand and read. Furthermore we liked the It’s On Us web page because it has a clear organization and many options for students who are seeking help. Finally, the web page for World Health Organization contains an language translation tool as well as an option to filter information by regions, which makes it more helpful and approachable. We believe that a combination of these 3 pages would be a great solution to achieve our purpose. 
 
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Design%20precedents%20v2.0%20-%20Project2.jpg)
  
