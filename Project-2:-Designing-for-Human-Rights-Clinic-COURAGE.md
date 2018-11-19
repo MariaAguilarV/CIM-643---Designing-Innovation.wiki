@@ -123,7 +123,7 @@ According to those themes, after a careful review, my team and I decided to focu
 ### 3.4 Design Precedents
 Below is a brief summary of our design precedents. More design precedents will be added soon as we are working on them:
 
-![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Design%20precedents%20v1.0%20-%20Project2.jpg)
+![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Design%20precedents%20v2.0%20-%20Project2.jpg)
  
 ## 4. Modeling  
 ### 4.1 Empathy maps
