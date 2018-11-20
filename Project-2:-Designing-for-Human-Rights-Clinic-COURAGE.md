@@ -222,6 +222,10 @@ The following image shows the sitemap of our proposed solution:
 </p>
 
 ### 6.2 Visual Mockups
+First of all, we wrote down all the information that we needed t include in the web page, then we developed some basics mockups in Illustrator, and finally we decided to use Wix.com to make the interactive prototype of the web page. I was responsible of finding the information, organize it in the different sections that we defined for the web page, and looking for documents to make an enhanced version for our printables. Amanda developed some icons in Illustrator as well as the PDFs to make our printables. Mackenzie personalized the template from Wix that we decided and also helped with the PDFs. 
+The following images show our process:
+![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Information%20to%20include%20-%20Project2.jpg)
+![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Homepage%20version%20-%20Project2.jpg)
 
 ### 6.3 Interactive Mockups
 
