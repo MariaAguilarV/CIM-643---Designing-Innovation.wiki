@@ -226,8 +226,7 @@ First of all, we wrote down all the information that we needed t include in the 
 The following images show our process:
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Information%20to%20include%20-%20Project2.jpg)
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Homepage%20version%20-%20Project2.jpg)
-
 ### 6.3 Interactive Mockups
-
+Screenshots of our final websites and link to our interactive prototype is [here]https://makikommt.wixsite.com/globalteam1)
 
 
