@@ -13,7 +13,7 @@
 [6. Design Framework](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-2:-Designing-for-Human-Rights-Clinic-COURAGE#6-design-framework)
 
 ## Project Overview
-For this project, Professor Tran divided the class into teams of 3-4 students to conduct design thinking and goal directed design  to propose design solutions to further COURAGE’s  work to “identify good practices and increase accountability” regarding domestic violence and sexual assault, both in the U.S. and globally. 2 teams will be assigned to look at the issue at the local/domestic level and 3 teams will be focused at looking at the issue from a global perspective to understand how the the needs are both similar but also different. In my case, I was assigned to the team focused on Latin America 
+For this project, Professor Tran divided the class into teams of 3-4 students to conduct design thinking and goal directed design  to propose design solutions to further COURAGE’s  work to “identify good practices and increase accountability” regarding domestic violence and sexual assault, both in the U.S. and globally. 2 teams will be assigned to look at the issue at the local/domestic level and 3 teams will be focused at looking at the issue from a global perspective to understand how the needs are both similar but also different. In my case, I was assigned to the team focused on Latin America. 
 
 For this course assignment, we will employ human centered design (HCD) techniques both in-class and outside of class to identify target stakeholders and users and their needs. This includes but is not limited to stakeholder mapping, interviewing, and competitive analysis of things they are currently using.
 
@@ -53,7 +53,7 @@ In class, before meeting our COURAGE team member, we did some brainstorming abou
 #### Home Truth: 
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Home%20Truth%20flyer.JPG)
 
-My first impresion about this topic came for Home Truth, a documentary film detailing a domestic violence survivor’s groundbreaking quest for justice that reached the U.S. Supreme Court and an international human rights tribunal. I attended the film screening at University of Miami and also joined a panel discussion featuring the filmmakers, human rights experts, and the survivor-activist herself – Jessica Lenahan.
+My first impression about this topic came for Home Truth, a documentary film detailing a domestic violence survivor’s groundbreaking quest for justice that reached the U.S. Supreme Court and an international human rights tribunal. I attended the film screening at University of Miami and also joined a panel discussion featuring the filmmakers, human rights experts, and the survivor-activist herself – Jessica Lenahan.
 
 Home Truth [available here](https://www.pbs.org/program/home-truth/) tells the story of Jessica Gonzales, who had experienced every parent’s worst nightmare when her three young daughters were killed after being abducted by their father in violation of a restraining order. Devastated, Jessica filed a lawsuit against the police, claiming they did not adequately enforce her restraining order despite her repeated calls for help that night. Determined to make sure her daughters did not die in vain, Jessica has pursued her case all the way to the U.S. Supreme Court and an international human rights tribunal, seeking to strengthen legal rights for domestic violence victims.
 
@@ -66,7 +66,7 @@ We stated some questions for our stakeholders that we asked according to their r
 * Are women in (country here) willing to come forward and report abuse?
 * Do you think women trust police departments?
 * How can rural communities have better access to prevention and intervention resources?
-* How does latin culture come into play with all of this?
+* How does Latin culture come into play with all of this?
 * What are the differences between public policy efforts in Latin America vs. US?
 * How can the community become involved with creating a violence prevention and intervention network?
 
@@ -76,7 +76,7 @@ As a group, we interviewed Rosie Hidalgo and Fernando Bertoncello. Mackenzie als
     **Senior Director of Public Policy for Casa de Esperanza: National Latin@ Network for Healthy Families and Communities**
 Rosie previously served as the Deputy Director for Policy at the Office on Violence Against Women (OVW) at the U.S. Department of Justice. Prior to working at OVW, Rosie had worked as the National Policy Director at Casa/NLN and served on the Steering Committee of the National Task Force to End Sexual and Domestic Violence where she played an active role in national advocacy efforts to reauthorize the Violence Against Women Act (VAWA) in 2013. Rosie previously worked at the National Latino Alliance for the Elimination of Domestic Violence and as an attorney at legal services programs for low-income families in New York City and in Northern Virginia. Rosie, the daughter of immigrants from Cuba, has spent a total of ten years as an adult living in three different countries in Latin America, including living in the Dominican Republic from 2002-2006, where she helped establish and coordinate a community-based domestic violence prevention and intervention network and worked as a consultant for the World Bank on social services reforms.
 
-Fortunately, we had the chance to talk woth Rosie. Several key takeaways from our talk with Rosie: When taking cases about domestic violence, it’s important to respect victims if they don’t want to call and report the case, a common phrase is “the police make it worst”.  Furthermore, in domestic violence cases, sometimes jail is not the solution because it could result in economic instability or revenge with contacts in high positions. She also talked a lot about data: The number of calls to report domestic violence was high, and law enforcement officials did not put enough resources to answer them. However, then the number of calls decreased, but the number of opened cases without solution increased. She thinks that a possible solution is a system to sort and display data to easily analyze and find the best approach to address the problems. She also said that we could use data to monitor what law enforcement is doing, or even a simple mobile app that could help people to report violence. Videos could also achieve this, for example **“tea consent”** [See video here](https://www.youtube.com/watch?v=oQbei5JGiT8) is a video that teach about consent making the analogy with a cup of tea.
+Fortunately, we had the chance to talk with Rosie. Several key takeaways from our talk with Rosie: When taking cases about domestic violence, it’s important to respect victims if they don’t want to call and report the case, a common phrase is “the police make it worst”.  Furthermore, in domestic violence cases, sometimes jail is not the solution because it could result in economic instability or revenge with contacts in high positions. She also talked a lot about data: The number of calls to report domestic violence was high, and law enforcement officials did not put enough resources to answer them. However, then the number of calls decreased, but the number of opened cases without solution increased. She thinks that a possible solution is a system to sort and display data to easily analyze and find the best approach to address the problems. She also said that we could use data to monitor what law enforcement is doing, or even a simple mobile app that could help people to report violence. Videos could also achieve this, for example **“tea consent”** [See video here](https://www.youtube.com/watch?v=oQbei5JGiT8) is a video that teach about consent making the analogy with a cup of tea.
 
 * #### Fernando Bertoncello:
     **Brazilian lawyer and current student at UM’s School of Law’s COURAGE**
@@ -85,7 +85,7 @@ A big case that we learned from Fernando was Maria Da Penha, a case that reached
 
 To address this situation, women’s groups in the region have begun to promote special women’s police units to be run and staffed by women. Brazil was the first country to establish these special units in 1985 with five countries following suit.  These centers are a example of victim centered solutions which should be replicated in many other countries. 
 
-Fernando also told us about the necessity of women to be represented by women, however he also mentioned **intersectionality**, which is a widespread problem that it's worth paying attention. 
+Fernando also told us about the necessity of women to be represented by women; however he also mentioned **intersectionality**, which is a widespread problem that it's worth paying attention. 
 > Intersectionality, "The interconnected nature of social categorizations such as race, class, and gender, regarded as creating overlapping and interdependent systems of discrimination or disadvantage; a theoretical approach based on such a premise." (Oxford Dictionary)
 
 * #### 26-yr-old woman from Colombia:
@@ -114,20 +114,20 @@ Amanda, Mackenzie and I met and we identified the following insight statements:
 * In what ways will a victim-centered approach  have the most potential for changing the culture? In what ways will media have potential to connect policy and culture?
 * How might we address the need to increase education about violence and abuse in less developed areas?
 
-Furthermore, as this is an impactful project, we joined forces in class and shared ideas to apply again the Insight Statements method as a class before starting on the posible solution for each team. The image below shows the statements grouped in the four identified main themes:
+Furthermore, as this is an impactful project, we joined forces in class and shared ideas to identify possible solutions. We applied again the Insight Statements method and identified four main themes (Shown in the image below). Then, each group had the opportunity to chose one of these themes.
 
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Insight%20Statements%20Class%20-%20Project%202.jpg)
 
-According to those themes, after a careful review, my team and I decided to focus on: **How might we buil on (share) existing materials/best practices?** thinking as the posible solution designing a **public platform**. 
+According to those themes, after a careful review, my team and I decided to focus on: **How might we build on (share) existing materials/best practices?** thinking as the possible solution designing a **public platform**. 
 
 ### 3.4 Design Precedents
-Below is a brief summary of our design precedents. From social campaigns to virtual reality designs, there are solutions aimed at assisting victims of domestic violence and sexaul assault. However there is no one place where you can find compiled information about them. Three of the web pages listed will prove to be useful for creating a solution: the COURAGE web page, UMiami’s It’s On Us web page, and the World Health Organization home page. The COURAGE page contains a lot of really good information; however, it is not well organized which makes it hard to understand and read. Furthermore we liked the It’s On Us web page because it has a clear organization and many options for students who are seeking help. Finally, the web page for World Health Organization contains an language translation tool as well as an option to filter information by regions, which makes it more helpful and approachable. We believe that a combination of these 3 pages would be a great solution to achieve our purpose. 
+Below is a brief summary of our design precedents. From social campaigns to virtual reality designs, there are solutions aimed at assisting victims of domestic violence and sexual assault. However there is no one place where you can find compiled information about them. Three of the web pages listed will prove to be useful for creating a solution: the COURAGE web page, University of Miami It’s On Us web page, and the World Health Organization home page. The COURAGE page contains a lot of really good information; however, it is not well organized which makes it hard to understand and read. Furthermore we liked the It’s On Us web page because it has a clear organization and many options for students who are seeking help. Finally, the web page for World Health Organization contains a language translation tool as well as an option to filter information by regions, which makes it more helpful and approachable. We believe that a combination of these 3 pages would be a great solution to achieve our purpose. 
 
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Design%20precedents%20v2.0%20-%20Project2.jpg)
  
 ## 4. Modeling  
 ### 4.1 Empathy maps
-In class, we applied the technique Empathy Mappping to gain a deeper insight into our users. As a team, we developed the empathy map of Paul, the Policymaker:
+In class, we applied the technique Empathy Mapping to gain a deeper insight into our users. As a team, we developed the empathy map of Paul, the Policymaker:
 
 <p align="center">
 <img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/EmpathyMap%20Policymaker%20-%20Project2.jpg" width="500" height="600" />
@@ -148,7 +148,7 @@ Based on our selected empathy maps, we developed 3 Personas that would represent
 
 ### 4.3 Rose, Thorn, Bud
 Amanda, Mackenzie and I met and we decided to apply the technique Rose, Thorn, Bud to analyze existing web pages aimed at 
-giving information for domestic violence victims and how could they would be developed for Latin America. 
+giving information for domestic violence victims and how could they be developed for Latin America. 
 
 For this method we should keep in mind the following key:
 
@@ -162,7 +162,7 @@ For this method we should keep in mind the following key:
 
 
 ### 4.4 Concept Mapping
-The proposed solution is a public online platform that will contain resources for law enforcemente, advocates, and victims to obtain information on course of action when dealing with sexual misconduct. We used the Concept Poster template from [LUMA](https://www.luma-institute.com/) to sketch our idea as shown below: 
+The proposed solution is a public online platform that will contain resources for law enforcement, advocates, and victims to obtain information on course of action when dealing with sexual misconduct. We used the Concept Poster template from [LUMA](https://www.luma-institute.com/) to sketch our idea as shown below: 
 
 <p align="center">
 <img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Concept%20Mapping%20-%20Project2.jpg"/>
@@ -174,13 +174,13 @@ We have developed Scenarios about the ideal user experiences to explain how our 
 ### 5.1 User Scenarios 
 We have developed 3 scenarios for each of the personas stated.
 
-1. Mackenzie developed a scenario for Mateo, a Colombian Police Officer. In this scenario Mateo doesn't have much experience with domestic abuse cases, and when a case about a women beign beated by her husband is assigned to him, he starts looking for resources online. He finds the COURAGE web page where he can learn about Officer responses protocol for victims of domestic violence as well as helpful resources for victims.  
+1. Mackenzie developed a scenario for Mateo, a Colombian Police Officer. In this scenario Mateo doesn't have much experience with domestic abuse cases, and when a case about a women being beaten by her husband is assigned to him, he starts looking for resources online. He finds the COURAGE web page where he can learn about Officer responses protocol for victims of domestic violence as well as helpful resources for victims.  
 
-2. Amanda developed a scenario for Amy, the Advocate. In this scenario, Amy is moving from a favel in Brazil to a wealthier are of Brazil, then she get to know about the Women's Police stations and she wonders how she can get involved in the awareness of domestic violence. She finds the the COURAGE web page where she finds helpful information that can be printed and distributed to areas that lack of technology. 
+2. Amanda developed a scenario for Amy, the Advocate. In this scenario, Amy is moving from a favela in Brazil to a wealthier are of Brazil, then she get to know about the Women's Police stations and she wonders how she can get involved in the awareness of domestic violence. She finds the COURAGE web page where she finds helpful information that can be printed and distributed to areas that lack of technology. 
 
-3. I have developed a scenario for Teresa, the victim. In this scenario Teresa feels helpless and full of doubts about her situation so she decides to look for help in the Internet. Fortunately she finds the COURAGE web page where she starts navigating, sha can change the web page language to spanish and she realizes then that the information given in this portal is useful for her situation. Finally, she finds an option to ask for help where she gets the contact information of different resources (as police stations, advocates, psychologists, etc.) that are near to her location.
+3. I have developed a scenario for Teresa, the victim. In this scenario Teresa feels helpless and full of doubts about her situation so she decides to look for help in the Internet. Fortunately she finds the COURAGE web page where she starts navigating, she can change the web page language to Spanish and she realizes then that the information given in this portal is useful for her situation. Finally, she finds an option to ask for help where she gets the contact information of different resources (as police stations, advocates, psychologists, etc.) that are near to her location.
 
-Below is the scenario that I have made for Teresa. 
+Below is the scenario that I made for Teresa. 
 
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Scnario%20victim.jpg)
 
@@ -192,19 +192,19 @@ Below is the scenario that I have made for Teresa.
 | 3  | The solution shall be inclusive to address domestic violence and sexual assault in the U.S. and Latin America.| 
 | 4  | The solution shall show the information organized in three categories related to: Law enforcement, Advocates, and Victims and survivors.|
 | 5  | Aside the three categories mentioned in Requirement 4, the solution shall contain information to be easily founded by any person who doesn’t consider himself or herself belong to any of those three categories.|
-| 6  | The solution shall have the option to change the language. Initially it will have the option to change from English to Spanish, in the future it could include other languages as portuguese.|
+| 6  | The solution shall have the option to change the language. Initially it will have the option to change from English to Spanish; in the future it could include other languages as Portuguese.|
 | 7  | The solution shall have an administrator that keeps information updated and translated to all the offered languages.|
 | 8  | The solution shall offer printable resources with relevant information in order to reach communities that lack of technology.|
 | 9  | The solution shall show, in all sections, a hotline or an optional resource to report domestic violence or sexual assault.|
 | 10 | The solution shall maintain a clean and simple aesthetics.|
 | 11 | The solution shall address the problem of domestic violence and sexual assault carefully and use appropriate language.|
-| 12 | The solution shall be accessible from any web browser as Google Chrome, INternet Explorer, Firefox or Safari.|
+| 12 | The solution shall be accessible from any web browser as Google Chrome, Internet Explorer, Firefox or Safari.|
 | 13 | The solution shall include the information of COURAGE project and current work.|
 | 14 | The solution shall include relevant upcoming events that may help to assist in the problem of domestic violence and sexual assault.|
 | 15 | The solution shall include the DOJ guidance for law enforcement.|
 
 ### 5.3 Key Functionality 
-The key factors driving our design solution included accessibility and clear information. After completing an audit of design precedents, we felt that a stakeholder visiting the site should be able to quickly access the information they need depending on who they are. For example, a victim, law enforcement or advocate may be looking for information on how to deal with a domestic violence situation and they would all need different resources to get the right information. We found that there was an overwhelming amount of information without a clear way of arriving to the information that you may need. For the user to find what they need efficiently, we decided to make an easy portal to enter the information once they identify who they are (victim/survivor, law enforcement or advocate). In addition, all the information must be available in multiple languages spoken around the world, as well as be up to date/relevant according to your location. To solve this issue, we decided to add a GPS option in order for a victim to know their rights in their area as well as where they can go for help. In addition, if a person quickly wants information without identifying themselves through the portal, we added quick links to important information on the header for all pages. Users should be able to download information as PDF printables in order to easily have this information handy and share it within their community. This website will help victims around the world to get help, law enforcement to follow correct procedures, and advocates to spread awareness on domestic violence.
+The key factors driving our design solution included accessibility and clear information. After completing an audit of design precedents, we felt that a stakeholder visiting the site should be able to quickly access the information they need depending on who they are. For example, a victim, law enforcement or advocate may be looking for information on how to deal with a domestic violence situation and they would all need different resources to get the right information. We found that there was an overwhelming amount of information without a clear way of arriving to the information that you may need. For the user to find what they need efficiently, we decided to make an easy portal to enter the information once they identify who they are (victim/survivor, law enforcement or advocate). In addition, all the information must be available in multiple languages spoken around the world, as well as be up to date/relevant according to your location. To solve this issue, we decided to add a GPS option in order for a victim to know their rights in their area as well as where they can go for help. In addition, if a person quickly wants information without identifying themselves through the portal, we added quick links to important information on the header for all pages. Users should be able to download information as PDF printable in order to easily have this information handy and share it within their community. This website will help victims around the world to get help, law enforcement to follow correct procedures, and advocates to spread awareness on domestic violence.
 
 ## 6. Design Framework
 ### 6.1 User Flows
