@@ -208,6 +208,18 @@ The key factors driving our design solution included accessibility and clear inf
 
 ## 6. Design Framework
 ### 6.1 User Flows
+We chose one main scenario to present our idea and the user flow. We chose the scenario for Mateo, the police officer. Mackenzie developed this scenario before; however, for this one, we added some details taking into account the last version we made for the web page prototype. 
+The image below shows this scenario:
+
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Main%20scenario%20-%20police%20officer%20-%20Project2.png" />
+</p>
+
+The following image shows the sitemap of our proposed solution: 
+
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/SiteMap%20Project2.png" />
+</p>
 
 ### 6.2 Visual Mockups
 
