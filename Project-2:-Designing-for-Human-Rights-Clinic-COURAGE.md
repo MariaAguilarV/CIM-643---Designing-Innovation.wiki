@@ -228,6 +228,14 @@ The following images show our process:
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Homepage%20version%20123-%20Project2.jpg)
 
 ### 6.3 Interactive Mockups
-Screenshots of our final websites and link to our interactive prototype is [here](https://makikommt.wixsite.com/globalteam1)
+Screenshots of our final website and link to our interactive prototype is [here](https://makikommt.wixsite.com/globalteam1)
 
+The first image shows how each section of advocates, law enforcement and victims look like, and the second image shows example of printable PDFs.
 
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Screenshots%20WebSite%20-%20Project2.jpg" width="400" height="500" />
+</p>
+
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Example%20PDFs%20-%20Project2.jpg"  />
+</p>
