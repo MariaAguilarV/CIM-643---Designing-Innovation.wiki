@@ -208,7 +208,7 @@ The key factors driving our design solution included accessibility and clear inf
 
 ## 6. Design Framework
 ### 6.1 User Flows
-We chose one main scenario to present our idea and the user flow. We chose the scenario for Mateo, the police officer. Mackenzie developed this scenario before; however, for this one, we added some details taking into account the last version we made for the web page prototype. 
+We chose the scenario for Mateo, the police officer as the main scenario to state our idea. Mackenzie developed this scenario before; however, for this one, we added some details taking into account the last version we made for the web page prototype. 
 The image below shows this scenario:
 
 <p align="center">
@@ -222,18 +222,18 @@ The following image shows the sitemap of our proposed solution:
 </p>
 
 ### 6.2 Visual Mockups
-First of all, we wrote down all the information that we needed t include in the web page, then we developed some basics mockups in Illustrator, and finally we decided to use Wix.com to make the interactive prototype of the web page. I was responsible of finding the information, organize it in the different sections that we defined for the web page, and looking for documents to make an enhanced version for our printables. Amanda developed some icons in Illustrator as well as the PDFs to make our printables. Mackenzie personalized the template from Wix that we decided and also helped with the PDFs. 
+First of all, we wrote down all the information that we needed to include in the web page, then we developed some basic mockups in Illustrator, and finally we decided to use Wix.com to make the interactive prototype. I was responsible of finding the information, organize it in the different sections that we defined for the web page, and looking for documents to make an enhanced version for our printables. Amanda developed some icons in Illustrator as well as the PDFs to make our printables. Mackenzie personalized the template from Wix that we decided to use and also helped with the PDFs. 
 The following images show our process:
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Information%20to%20include%20-%20Project2.jpg)
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Homepage%20version%20123-%20Project2.jpg)
 
 ### 6.3 Interactive Mockups
-Screenshots of our final website and link to our interactive prototype is [here](https://makikommt.wixsite.com/globalteam1)
+The link to our interactive prototype is [here](https://makikommt.wixsite.com/globalteam1)
 
-The first image shows how each section of advocates, law enforcement and victims look like, and the second image shows example of printable PDFs.
+The following images show screenshots of our final website. The first image shows how each section of advocates, law enforcement and victims look like, and the second image shows example of printable PDFs.
 
 <p align="center">
-<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Screenshots%20WebSite%20-%20Project2.jpg" width="400" height="500" />
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Screenshots%20WebSite%20-%20Project2.jpg" width="500" height="600" />
 </p>
 
 <p align="center">
