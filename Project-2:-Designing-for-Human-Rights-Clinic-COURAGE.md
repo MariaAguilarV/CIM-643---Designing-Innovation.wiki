@@ -162,7 +162,7 @@ For this method we should keep in mind the following key:
 
 
 ### 4.4 Concept Mapping
-The proposed solution is a public online platform that will contain resources for law enforcemente, advocates, and victims to obtain information on course of action when dealing with sexual missconduct. We used the Concept Poster template from [LUMA](https://www.luma-institute.com/) to sketch our idea as shown below: 
+The proposed solution is a public online platform that will contain resources for law enforcemente, advocates, and victims to obtain information on course of action when dealing with sexual misconduct. We used the Concept Poster template from [LUMA](https://www.luma-institute.com/) to sketch our idea as shown below: 
 
 <p align="center">
 <img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Concept%20Mapping%20-%20Project2.jpg"/>
