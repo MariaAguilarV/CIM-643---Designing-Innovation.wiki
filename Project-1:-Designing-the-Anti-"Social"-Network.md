@@ -16,6 +16,8 @@
 
 [7. Design Framework](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-1:-Designing-the-Anti-%22Social%22-Network#7-design-framework)
 
+[8. Submitting to Student Design Competition CHI 2019]
+
 ## Project Overview
 The current project aims to "Design a system to enhance how people weave together within communities and wider society as a whole” (CHI 2019 SDC). In the following sections, I will describe all the stages we have been trough these two first months in the Designing Innovation Class. We were divided in groups to propose and design solutions applying methods of Human Centered Design for looking, understanding and making. All these activities and techniques were based in the Project Planning Kit from [LUMA INSTITUTE](https://www.luma-institute.com/). <br>
 <br>
@@ -337,3 +339,5 @@ And yes! Our activity book came into life and it had been tested by these little
 <p align="center">
 <img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Activity%20book%20-%20testers.JPG"/>
 </p>
+
+## 8. Student Design Competition CHI 2019
