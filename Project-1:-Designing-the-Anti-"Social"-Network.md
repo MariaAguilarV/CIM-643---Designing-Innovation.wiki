@@ -28,14 +28,14 @@ It is important to mention that, as we were moving forward to each stage of the 
 </p>
 
 ## 1. Identifying the community
-* #### Week 1: 
+#### Week 1: 
 **Designing Innovation, the first class:** We identified different interests and communities where we belong or would like to belong. It was a great idea to meet each other as it was our first class in the [MFA in Interactive Media](http://com.miami.edu/interactive-media-mfa), but it also was the intro to the first project about connecting communities.
 
 <p align="center">
 <img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/First%20class%20Brainstorm.png" width="700" height="700" />
 </p>
 
-* #### Week 2:
+#### Week 2:
 This week, Deb and I met to brainstorm about some communities and topics that we could work on for this project. Some of them were: International students, Photographers, healthy food and quality of life of elderly people. 
 
 In class, we applied techniques as concept mapping and clustering to identify different communities. Then, we made small groups to work collaboratively on our first design project about the community of our preference.
