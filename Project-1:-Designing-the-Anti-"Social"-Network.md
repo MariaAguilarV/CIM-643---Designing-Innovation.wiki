@@ -19,7 +19,7 @@
 [8. Submitting to Student Design Competition CHI 2019](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/wiki/Project-1:-Designing-the-Anti-%22Social%22-Network#8-student-design-competition-chi-2019)
 
 ## Project Overview
-The current project aims to "Design a system to enhance how people weave together within communities and wider society as a whole” (CHI 2019 SDC). In the following sections, I will describe all the stages we have been trough these two first months in the Designing Innovation Class. We were divided in groups to propose and design solutions applying methods of Human Centered Design for looking, understanding and making. All these activities and techniques were based in the Project Planning Kit from [LUMA INSTITUTE](https://www.luma-institute.com/). <br>
+The current project aims to "Design a system to enhance how people weave together within communities and wider society as a whole” (CHI 2019 SDC). In the following sections, I will describe all the stages we have been through these two first months in the Designing Innovation Class. We were divided in groups to propose and design solutions applying methods of Human Centered Design for looking, understanding and making. All these activities and techniques were based in the Project Planning Kit from [LUMA INSTITUTE](https://www.luma-institute.com/). <br>
 <br>
 It is important to mention that, as we were moving forward to each stage of the design, we started to gain deeper understanding of the problem and the context, thus we could narrow our solution. This is why some sections of this document contain two labels: **[initial approach]** and **[updated approach]**, this means that some concepts were refined along the project. A brief summary of this journey could be seen below, since we started to identify the stakeholders until we came up with our solution called "Education Kitchen". 
 <br>
@@ -39,7 +39,7 @@ It is important to mention that, as we were moving forward to each stage of the 
 This week, Deb and I met to brainstorm about some communities and topics that we could work on for this project. Some of them were: International students, Photographers, healthy food and quality of life of elderly people. 
 
 In class, we applied techniques as concept mapping and clustering to identify different communities. Then, we made small groups to work collaboratively on our first design project about the community of our preference.
-Deb, I and two other students more were interested on healthy food, that is why we joined to work on our project about **Food deserts**.
+Deb, I and two other students more were interested on healthy food, this is why we joined to work on our project about **Food deserts**.
 
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Affinity%20clustering.jpg)
 
@@ -58,11 +58,11 @@ Deb, I and two other students more were interested on healthy food, that is why 
 
 ## 2. Purpose
 When defining the purpose, we should keep in mind the following instruction:
-> Your purpose should be something your team feel is foundational and constant for the project. Everything else might shift, but the purpose should not change.
+> Your purpose should be something your team feels is foundational and constant for the project. Everything else might shift, but the purpose should not change.
 
-It took me some time to differentiate between the project's purpose and objective. However, with the instruction above, the ideas became more clear:
+It took me some time to differentiate between the project's purpose and objective. However, with the instruction above, the ideas became clearer:
 
-The main purpose of the project is **bring communities together**. We want to design a system that covers the spectrum
+The main purpose of the project is **bringing communities together**. We want to design a system that covers the spectrum
 of health for populations. People have different relationships with food, even for upper middle income households. Food choices and decisions may not be “healthy” regardless of income or proximity to healthy food.  
 
 ## 3. Objective
@@ -70,7 +70,7 @@ When defining the objective, we should keep in mind the following instruction:
 > The key problem you are trying to address with your design including its intended audience. Identify the scope of the project.
 
 **[Initial approach]:** Food deserts are defined as parts of the country vapid of fresh fruit, vegetables, and other healthful whole foods, usually found in impoverished areas. This is largely due to a lack of grocery stores, farmers' markets, and healthy food providers. 
-Our intended audience are people who live in food deserts in US and our main goal is to connect them with the right people in order to give them access to a healthy diet.
+Our intended audience is people who live in food deserts in US and our main goal is to connect them with the right people in order to give them access to a healthy diet.
 
 Possible solutions before research are: 
 
@@ -95,7 +95,7 @@ In class we did some brainstorming about our stakeholders and possible solutions
 <img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Stakeholders%20brainstorm%201.jpg" width="500" height="600" />
 </p>
 
-After class, we met by Google Hangout to stablish our stakeholders and who will interview each of us. The list of our stakeholders is in our Team Google drive.
+After class, we met by Google Hangout to establish our stakeholders and who will interview each of us. The list of our stakeholders is in our Team Google drive.
 
 <p align="center">
 <img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Stakeholders%20interviews.jpg" width="700" height="700" />
@@ -125,19 +125,19 @@ After class, we met by Google Hangout to stablish our stakeholders and who will 
 * For Registered Dietitian:
 
     * How does the diet of someone live in a food desert affect their overall wellbeing and health?
-    * What are the factors that contribute to dietary behaviour at a household or ‘family’ level?
-    * How would you help someone change their lifestyle habits who has lived in a food desert?
+    * What are the factors that contribute to dietary behavior at a household or ‘family’ level?
+    * How would you help someone, who has lived in a food desert, to change his/her lifestyle habits?
 
 ### 4.3 User Interviews and Observations
-We planned a field trip to Legion Park Farmer's Market to meet Art Friedlich and Jeannie Necessary from [Urban Oasis Project](http://www.urbanoasisproject.org/), and we also met Roger Horne from [Cerasee Farm](https://nationswell.com/cerasee-farm-inner-city-garden/), a project of Urban Greenworks. Urban Oasis and Urban Greenworks are Miami - based non profit that seek to bring healthy food to communities. It was great to talk to them as we could have a far understanding of what are the issues of food deserts and, in general, problems of accesibility to healthy food. 
+We planned a field trip to Legion Park Farmer's Market to meet Art Friedlich and Jeannie Necessary from [Urban Oasis Project](http://www.urbanoasisproject.org/), and we also met Roger Horne from [Cerasee Farm](https://nationswell.com/cerasee-farm-inner-city-garden/), a project of Urban Greenworks. Urban Oasis and Urban Greenworks are Miami - based nonprofit that seek to bring healthy food to communities. It was great to talk to them as we could have a far understanding of what are the issues of food deserts and, in general, problems of accessibility to healthy food. 
 
-Below is a picture taken from Deb's instagram from our work! 📸 
+Below is a picture taken from Deb's Instagram from our work! 📸 
 
 <p align="center">
 <img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/InstagramPost-LegionPark-FarmersMarket-090818.png" width="700" height="400" />
 </p>
 
-In addition to these interesting conversations, I interviewd two more people. I used the interview template from [LUMA](https://www.luma-institute.com/) to sort my questions and answers.
+In addition to these interesting conversations, I interviewed two more people. I used the interview template from [LUMA](https://www.luma-institute.com/) to sort my questions and answers.
 
 * #### Claudia Aguilar:
     **Pediatrics Resident at Jackson Memorial Hospital**
@@ -151,7 +151,7 @@ In addition to these interesting conversations, I interviewd two more people. I 
 Claudia has patients from different backgrounds from low income to excellent socio economic status and she gave me a general perspective about health awareness. 
 What I learned from this interview is that the main source of education in health is the family because children are direct reflex of the familiar habits when talking about nutrition. Before this interview, I thought that one of the main sources could be schools; however, Claudia told me that Obama’s government had made many improvements in the supplies of food and caloric content for breakfasts/lunch at schools. Although there were made huge changes, kids still prefer pizza and hamburgers rather than vegetables or beans. Why is that? Because food education comes from house, if parents eat healthy, then children will eat healthy too. This lead us to believe that we should focus on create habits on parents, then they will show their kids to eat healthy and they will reproduce in the future with their own families.  
 
-Claudia also gave me a web page that she likes as a resource for families that are interested in improve the nutritions of their children: [choosemyplate.org](https://www.choosemyplate.gov/)
+Claudia also gave me a web page that she likes as a resource for families that are interested in improve the nutrition of their children: [choosemyplate.org](https://www.choosemyplate.gov/)
 
 Another surprising topic that Claudia talked a little bit about is organic food. It was surprising for me because she told me that there are no studies that demonstrate that organic food is more nutritious than conventional food and sometimes it is as twice the price of a normal food. This is important to consider because sometimes people have misunderstandings about this topic and think that eat healthy means eat organic food. 
 
@@ -160,7 +160,7 @@ Another surprising topic that Claudia talked a little bit about is organic food.
 
 I have important highlights from Daniela’s interview:
 
-She talked about the accuracy of information about nutritionism. She thinks that social media has a huge impact on health awareness; however she believes that this information has to be regulated or supervised because sometimes people give some wrong information and could cause health diseases in the future. She is going to send me the web pages that she likes to use as a resource for their patients. 
+She talked about the accuracy of information about nutrition. She thinks that social media has a huge impact on health awareness; however she believes that this information has to be regulated or supervised because sometimes people give some wrong information and could cause health diseases in the future. She is going to send me the web pages that she likes to use as a resource for their patients. 
 
 She also talked about organic food. She confirmed what Claudia said about organic food not being more nutritious than conventional food. She also told me about the [dirty dozen](https://www.cbsnews.com/news/strawberries-top-2018-dirty-dozen-list-fruits-vegetables-pesticides-environmental-working-group/), which is a list of twelve fruits and vegetables based on pesticide contamination. Products from this list are recommended to buy organic, however, she does not insist too much on this with her patients because it does not mean that the organic version are more nutritive. "Outside researchers point out that overall pesticide chemical residues found on these fruits and vegetables are far below what has been scientifically deemed tolerable for human consumption,  and according to federal safety standards they do not pose a health risk."
 
@@ -175,18 +175,18 @@ We’ve learned the following about our stakeholders:
 * The youth in underserved populations are most willing to participate and be the change agents within their communities.
 * Design interventions must be created WITH the community. It is mission critical to the long-term viability of any solution. For example, starting a farmer’s market in a community without the support and trust of the people in the community will never take off or succeed.
 * “Food desert” leaves a bad taste and further discriminates.
-* Organizations who help these communities need to collaborate to address larger goals other than their individual missions.
+* Organizations that help these communities need to collaborate to address larger goals other than their individual missions.
 * Health literacy is a core issue
 * A holistic approach and view is critical to change; interventions in isolation are not effective.
 
 ### 4.5 Design Precedents
 Although the "Design Document Template" given by the Professor in class suggested to fill in the design precedents section first, we did it after the interviews and before moving on to the next stage because we had a broader understand of the problem we wanted to address. 
 
-Below is a brief summary of our design precedents, more details can fe bound in our design group document. 
+Below is a brief summary of our design precedents, more details can be bound in our design group document. 
 ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Design%20precedents.jpg)
 
 ## 5. Modeling
-In class, we applied the technique **Empathy Mappping**, a collaborative tool that helped us to gain a deeper insight into our users. 
+In class, we applied the technique **Empathy Mapping**, a collaborative tool that helped us to gain a deeper insight into our users. 
 We identified 3 empathy maps:
 
 <p align="center">
@@ -206,10 +206,10 @@ Based on our empathy maps,  we developed 3 Personas that would represent our tar
 **[Updated approach]**
 When we started working on the scenarios, we realized that we had to make some changes to our personas in order to fit them into our concept map, thus, below is the updated version of each persona:
 
-1. Patrick became a School Teacher, with a Bachelors in Education and MM in English, his goals are helping students become more informed about fresh food and its accesibility, and influencing others to improve their own daily eating habits.
-2. Anna kept as a Urban Farmen whose goals are increasing "health literacy to be more holistic, not just food, and organizing a collective of like-minded individuals for greater influence and progress of healthy life.
+1. Patrick became a School Teacher, with a Bachelor in Education and MM in English; his goals are helping students become more informed about fresh food and its accessibility, and influencing others to improve their own daily eating habits.
+2. Anna kept as a Urban Farmer whose goals are increasing "health literacy to be more holistic, not just food, and organizing a collective of like-minded individuals for greater influence and progress of healthy life.
 
-3. Ashley kept as a 12 years old kid, who doesn't understand the importance of eating healthy, however, as part of a school project, she got very curious about growing fresh food. 
+3. Ashley kept as a 12 years old kid, who doesn't understand the importance of eating healthy; however, as part of a school project, she got very curious about growing fresh food. 
 
  ![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Updated%20personas.jpg)
 
@@ -220,7 +220,7 @@ When use this technique, we should keep in mind the following concepts:
 **b. Bud:** An area of opportunity or idea yet to be explored <br>
 **c. Thorn:** Something that isn’t working or something negative <br>
 
-Below are the analysis of rewards apps, mealkits, print Graphics & posters visualization, and app games. <br>
+Below are the analysis of rewards apps, meal kits, print Graphics & posters visualization, and app games. <br>
 * **a. Rose:** Red post-its
 * **b. Bud:** Yellow post-its
 * **c. Thorn:** Blue post-its
@@ -235,13 +235,13 @@ The following diagram, made by Deb, shows how our ideas and concepts were interr
 <img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/FF4%20-%20Concept%20mapping.JPG" width="600" height="450" />
 </p>
  
-The proposed solution is a Kit, which we have called the **"Education Kitchen"** Kit, which will be a set of different educational materials for school teacher to give to their students. Some of the material that the kit will contain are:
+The proposed solution is a Kit, which we have called the **"Education Kitchen"** Kit, which will be a set of different educational materials for school teacher to give to their students. Some of the materials that the kit will contain are:
 
-* Activity book: Several activity book to give the students. They will contain fun information about health literacy and will be complemented with life experiences as going to the farm. It will also contain special images to be scaned by smart devices and see relevant information about fresh food using Augmented Reality. 
+* Activity book: Several activity books to give the students. They will contain fun information about health literacy and will be complemented with life experiences as going to the farm. It will also contain special images to be scanned by smart devices and see relevant information about fresh food using Augmented Reality. 
 
 * Seeds: Teachers will be able to give seed to their students to take home and start growing their own garden.
 
-* Recipes: It will also containt easy recipes for kids to cook their own meels at home using what they know about fresh and healthy food. 
+* Recipes: It will also contain easy recipes for kids to cook their own meals at home using what they know about fresh and healthy food. 
 
 We used the Concept Poster template from [LUMA](https://www.luma-institute.com/) to present our solution. Below is the poster made by Laura.
 
@@ -253,7 +253,7 @@ We used the Concept Poster template from [LUMA](https://www.luma-institute.com/)
 We have developed Scenarios about the ideal user experiences to explain how our product fits into each of our persona's life and environment, and how it helps them achieve their goals. 
 
 ### 6.1 User Scenarios
-Before developing the scenarios, we decided to make some changes of the personas that me had to adapt them to the concept idea of the product that we will propose (See 5.1 Personas section for the updated personas). 
+Before developing the scenarios, we decided to make some changes of the personas that we had to adapt them to the concept idea of the product that we will propose (See 5.1 Personas section for the updated personas). 
 
 We have developed 3 scenarios for each of the personas stated. 
 
@@ -324,11 +324,11 @@ Laura also developed an interactive prototype to get an idea of how the native A
 </p>
 
 ### 7.4 Feedback about Initial Prototype (User “Testing”)
-* In class, we received feedaback from other group. They found our solution pretty well designed and they understood the idea very fast, they did not need to ask us additional questions, which we think is important because it means that we have addresed our solution in a good way.
+* In class, we received feedback from other group. They found our solution pretty well designed and they understood the idea very fast, they did not need to ask us additional questions, which we think is important because it means that we have addressed our solution in a good way.
 
 * Professor Lien also liked our solution, she suggested us to include an image of the recipe in the activity book and finally she thought it would be important to test our prototype with at least a real stakeholder. 
 
-* Later, in the same class, we presented our solution to a guest, Professor Clay, who gave us helpful feedback and left us thinking in many other ideas to enhance our solution. On the tech side (AR), Clay spoke about “unlockable items”, he encouraged us to think about how the AR aspects could be more than nutrition information; something really special and it could tie into a website layer as well; an opportunity to educate at a global scale from a local level. His ideas for a journal or “pen pal” concept was interesting and one to seriously consider moving forward.
+* Later, in the same class, we presented our solution to a guest, Professor Clay, who gave us helpful feedback and left us thinking in many other ideas to enhance our solution. On the tech side (AR), Clay spoke about “unlockable items”, he encouraged us to think about how the AR aspects could be more than nutrition information; something really special and it could tie into a website layer as well; an opportunity to educate at a global scale from a local level. His ideas for a journal or “pen pal” concept were interesting and one to seriously consider moving forward.
 
 Education Kitchen overall was well-received. Ideally we would have been able to connect with at least one of our stakeholders to present and offer them a chance to give us feedback directly as well as use the AR app prototype. In the near future, we hope to accomplish this after implementing additional feedback we received.
 
