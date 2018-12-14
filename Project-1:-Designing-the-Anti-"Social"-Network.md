@@ -341,3 +341,10 @@ And yes! Our activity book came into life and it had been tested by these little
 </p>
 
 ## 8. Student Design Competition CHI 2019
+Coming back from Thanksgiving break we started our next iteration of Education Kitchen to get ready for the [Student Design Competition CHI 2019](https://chi2019.acm.org/authors/student-design-competition/). 
+
+> This competition has grown in the last years into a premier venue for extremely talented students to demonstrate their skills in Interaction Design and User Experience. The SDC poses a real-world challenge and demands that teams of students use myriad approaches (design research, brainstorming, prototyping, implementation, and evaluation, for starters) to develop their submissions. (SDC 2019)
+
+In this opportunity, Laura and Deb decided to work on other projects for the competition; however, other classmate joined us, Amanda Barry, and it went really well, we ended up with a great final project that I will describe in the following sections.  
+
+The first step was refining our idea of what the kit will include and also incorporate the feedback we received from Professor Lien, Clay and other classmates on our last presentation. 
