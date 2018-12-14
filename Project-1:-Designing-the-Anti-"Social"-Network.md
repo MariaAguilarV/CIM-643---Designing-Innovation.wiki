@@ -370,8 +370,13 @@ The second round of user testing involved the additional stakeholders of a kinde
 
 After these rounds of user testing, the two main functionalities that we added in the workbook where the interactive recipes and the word search activity to teach nutritions fucts in a fun way. 
 
-👷 building image of sticker making process
-👷 building image of word search making process
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/MakingStickers-Project3.jpg" width="400" height="600" />
+</p>
+
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/WordSearch-Project3.jpg.jpg" width="400" height="600" />
+</p>
 
 ### 8.2 Submission Materials
 In order to get ready for the competition we had to develop 3 products: A extended abstract, a poster and a video.
