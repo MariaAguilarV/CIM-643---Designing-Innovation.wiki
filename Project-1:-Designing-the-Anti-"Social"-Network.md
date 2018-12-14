@@ -345,6 +345,14 @@ Coming back from Thanksgiving break we started our next iteration of Education K
 
 > This competition has grown in the last years into a premier venue for extremely talented students to demonstrate their skills in Interaction Design and User Experience. The SDC poses a real-world challenge and demands that teams of students use myriad approaches (design research, brainstorming, prototyping, implementation, and evaluation, for starters) to develop their submissions. (SDC 2019)
 
-In this opportunity, Laura and Deb decided to work on other projects for the competition; however, other classmate joined us, Amanda Barry, and it went really well, we ended up with a great final project that I will describe in the following sections.  
+In this opportunity, Laura and Deb decided to work on other projects for the competition; however, Mackenzie and I wanted to continue working on this project and also other classmate wanted to join us, Amanda Barry, and together we did a pretty good job!  
 
+### 8.1 Prototype and User Testing
 The first step was refining our idea of what the kit will include and also incorporate the feedback we received from Professor Lien, Clay and other classmates on our last presentation. 
+
+### 8.2 Material for submission
+In order to get ready for the competition we had to develop 3 products:
+* Extended abstract
+* Poster
+* Video 
+
