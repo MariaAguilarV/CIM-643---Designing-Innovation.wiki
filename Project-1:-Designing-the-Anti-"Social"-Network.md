@@ -348,9 +348,29 @@ Coming back from Thanksgiving break we started our next iteration of Education K
 In this opportunity, Laura and Deb decided to work on other projects for the competition; however, Mackenzie and I wanted to continue working on this project and also other classmate wanted to join us, Amanda Barry, and together we did a pretty good job!  
 
 ### 8.1 Prototype and User Testing
-The first step was refining our idea of what the kit will include and also incorporate the feedback we received from Professor Lien, Clay and other classmates on our last presentation. 
+The first step was refining our idea of the kit's content including the feedback we received from Professor Lien, Professor Clay and other classmates on our last presentation. 
 
-### 8.2 Material for submission
+* The workbook will include information about different fruits and vegetables, but for testing purposes, we decided to focus on one specific fruit/vegetable with all the activities we wanted to include. In this case, we developed activities for "Tom, the tomato". 
+
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/TomTomato-Project3.jpeg" width="200" height="200" />
+</p>
+
+* About the "unlockable" feature suggested by Professor Clay, we thought that this should be a feature that ensures that the kid finishes the correspondent activity. Thus, we decided that the AR component should recognize when the page was fully colored to actually work and show the animation. 
+
+* For the prototype and user testing, we focused on the workbook. Unfortunately we could not prototype the AR component; however, we explained our idea in class and we received some feedback from Professor Lien suggesting to enhance this component and establish its utility. The following image shows the ideas she shared with us. 
+
+<p align="center">
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/ARFeedback%20-%20Project3.jpeg" width="400" height="600" />
+</p>
+
+For initial user testing, a five-year-old child and her parent used a prototype of the kit that involved coloring pages and recipes. The augmented reality component was discussed but not realized. There was general confusion about the AR component. The child was excited to see that one of the recipes was pizza, to the point of being distracted from the other workbook pages. 
+
+The second round of user testing involved the additional stakeholders of a kindergarten teacher and a nanny. This time we added a new interactive element to the recipe section where a child “follows along” with the real-life recipe by creating recipes with stickers of ingredients. The nanny was supportive of this addition and enjoyed the prospects of a child being able to interactive with the workbook without a needed augmented reality component. The teacher pointed out the lack of a nutrition page in the book, which is key in tying together healthy eating with fresh produce. This page was added in the form of a “Let’s Play!” page, which features a word search. During this round of user testing, AR focus was changed to incorporate informative videos that tie Tom the Tomato with real life scenarios.  
+
+
+
+### 8.2 Submission Materials
 In order to get ready for the competition we had to develop 3 products:
 * Extended abstract
 * Poster
