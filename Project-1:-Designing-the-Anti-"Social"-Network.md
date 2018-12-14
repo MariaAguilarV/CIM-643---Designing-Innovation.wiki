@@ -395,14 +395,17 @@ In order to get ready for the competition we had to develop 3 products: An exten
 Each of these materials had certain requirements and specifications to follow. I was in charge of writing the paper and Mackenzie was responsible for making the poster and video; Amanda helped us with the graphics and designs. 
 
 * Extended Abstract:
-In order to fulfill the format requirements for the paper, we used [Overleaf](https://www.overleaf.com). It was the first time I was using this tool and I found it extremely useful; however, I thought that the best way to handle the paper was writing it in Google docs and, once it was reviewed and approved by all the team members, I put the content into an Overleaf project. I loved using Overleaf for formatting, the only issue I found was that there was too many versions of the template that SIGCHI requires, so this might be confusing and maybe it could lead us to use the wrong template.   
+In order to fulfill the format requirements for the paper, we used [Overleaf](https://www.overleaf.com). It was the first time I was using this tool and I found it extremely useful; however, I thought that the best way to handle the paper was writing it in Google docs and, once it was reviewed and approved by all the team members, I put the content into an Overleaf project. I loved using Overleaf for formatting, the only issue I found was that there was too many versions of the template that SIGCHI requires, so this might be confusing and maybe it could lead us to use the wrong template.
+Overall the paper containg all our design process from the ideation stage until the feedback we received in the last class from Professor Lien and her special guest RebeKah Monson.
 
 [Link to Extended Abstract - Education Kitchen](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/ExtendedAbstract-EducationKitchen.pdf)
 
 * Video:
-Mackenzie used [Wondershare Filmora](https://filmora.wondershare.com/) to make the video. She did an amazing job! Also we thought that it would be nice to include our cute little tester in our video. 
+Mackenzie used [Wondershare Filmora](https://filmora.wondershare.com/) to make the video. She did an amazing job! Also we thought that it would be nice to include our cute little tester in our video.<br>
 
 [Link to video - Education Kitchen](https://vimeo.com/305978580)
 
-* Poster  
+* Poster:
+Mackenzie made the poster as well, because of the limited space, we though it should contain only a brief summary of Education Kitchen.<br>
 
+[Link to poster - Education Kitchen](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Poster-EducationKitchenv1.pdf)
