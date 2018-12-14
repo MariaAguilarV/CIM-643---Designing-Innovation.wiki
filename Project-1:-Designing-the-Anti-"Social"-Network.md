@@ -396,7 +396,7 @@ Each of these materials had certain requirements and specifications to follow. I
 
 * Extended Abstract:
 In order to fulfill the format requirements for the paper, we used [Overleaf](https://www.overleaf.com). It was the first time I was using this tool and I found it extremely useful; however, I thought that the best way to handle the paper was writing it in Google docs and, once it was reviewed and approved by all the team members, I put the content into an Overleaf project. I loved using Overleaf for formatting, the only issue I found was that there was too many versions of the template that SIGCHI requires, so this might be confusing and maybe it could lead us to use the wrong template.
-Overall the paper containg all our design process from the ideation stage until the feedback we received in the last class from Professor Lien and her special guest RebeKah Monson.
+Overall the paper containg all our design process from the ideation stage until the feedback we received in the last class from Professor Lien and her special guest Rebekah Monson. <br>
 
 [Link to Extended Abstract - Education Kitchen](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/ExtendedAbstract-EducationKitchen.pdf)
 
