@@ -364,15 +364,21 @@ The first step was refining our idea of the kit's content including the feedback
 <img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/ARFeedback%20-%20Project3.jpeg" width="400" height="600" />
 </p>
 
-For initial user testing, a five-year-old child and her parent used a prototype of the kit that involved coloring pages and recipes. The augmented reality component was discussed but not realized. There was general confusion about the AR component. The child was excited to see that one of the recipes was pizza, to the point of being distracted from the other workbook pages. 
+For initial user testing, a five-year-old child and her parent used a prototype of the kit that involved coloring pages and recipes. The child was excited to see that one of the recipes was pizza, to the point of being distracted from the other workbook pages. 
 
 The second round of user testing involved the additional stakeholders of a kindergarten teacher and a nanny. This time we added a new interactive element to the recipe section where a child “follows along” with the real-life recipe by creating recipes with stickers of ingredients. The nanny was supportive of this addition and enjoyed the prospects of a child being able to interactive with the workbook without a needed augmented reality component. The teacher pointed out the lack of a nutrition page in the book, which is key in tying together healthy eating with fresh produce. This page was added in the form of a “Let’s Play!” page, which features a word search. During this round of user testing, AR focus was changed to incorporate informative videos that tie Tom the Tomato with real life scenarios.  
 
+After these rounds of user testing, the two main functionalities that we added in the workbook where the interactive recipes and the word search activity to teach nutritions fucts in a fun way. 
 
+👷 building image of sticker making process
+👷 building image of word search making process
 
 ### 8.2 Submission Materials
-In order to get ready for the competition we had to develop 3 products:
-* Extended abstract
-* Poster
-* Video 
+In order to get ready for the competition we had to develop 3 products: A extended abstract, a poster and a video.
+For each of these materials we had to follow certain requirements and specifications. I was in charge of the paper and Amanda was in charged of the poster and video. Amanda helped us with the graphics and designs. 
+
+👷 
+* Extended Abstract
+* Video
+* Poster  
 
