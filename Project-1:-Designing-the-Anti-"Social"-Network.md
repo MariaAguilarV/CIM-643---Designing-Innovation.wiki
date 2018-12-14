@@ -388,6 +388,8 @@ Finally, we decided that our kit will include the following materials:
 
 The following image shows each page of the workbook in detail:
 
+![](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/EducationKItchenWorkbook-Project3.jpg)
+
 ### 8.2 Submission Materials
 In order to get ready for the competition we had to develop 3 products: An extended abstract, a poster and a video.
 For each of these materials we had to follow certain requirements and specifications. I was in charge of writing the paper and Mackenzie was responsible for making the poster and video; Amanda helped us with the graphics and designs. 
