@@ -368,7 +368,7 @@ For initial user testing, a five-year-old child and her parent used a prototype 
 
 The second round of user testing involved the additional stakeholders of a kindergarten teacher and a nanny. This time we added a new interactive element to the recipe section where a child “follows along” with the real-life recipe by creating recipes with stickers of ingredients. The nanny was supportive of this addition and enjoyed the prospects of a child being able to interactive with the workbook without a needed augmented reality component. The teacher pointed out the lack of a nutrition page in the book, which is key in tying together healthy eating with fresh produce. This page was added in the form of a “Let’s Play!” page, which features a word search. During this round of user testing, AR focus was changed to incorporate informative videos that tie Tom the Tomato with real life scenarios.  
 
-After these rounds of user testing, the two main functionalities that we added in the workbook where the interactive recipes and the word search activity to teach nutritions fucts in a fun way. 
+After these rounds of user testing, the two main functionalities that we added in the workbook where the interactive recipes and the word search activity to teach nutrition facts in a fun way. 
 
 <p align="center">
 <img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/MakingStickers-Project3.jpg" width="400" height="400" />
