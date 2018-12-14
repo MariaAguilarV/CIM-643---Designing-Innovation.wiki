@@ -375,14 +375,23 @@ After these rounds of user testing, the two main functionalities that we added i
 </p>
 
 <p align="center">
-<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/WordSearch-Project3.jpg" width="400" height="400" />
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Making%20Stickers%20-%20Project3.jpg.jpg" width="400" height="400" />
 </p>
 
-### 8.2 Submission Materials
-In order to get ready for the competition we had to develop 3 products: A extended abstract, a poster and a video.
-For each of these materials we had to follow certain requirements and specifications. I was in charge of the paper and Amanda was in charged of the poster and video. Amanda helped us with the graphics and designs. 
+Finally, we decided that our kit will include the following materials:
 
-👷 
+* Workbook: Contains various activities, such as coloring pages that explain the origins of a seed, the life cycle of a plant and nutritional facts. Interactive recipes are also included, the workbook comes with stickers that correspond to the different ingredients required for each recipe and children are in charge of “mixing” these ingredients on the page, while parents help them with the recipe in real-life. 
+
+* Gardening elements: A pot, soil and various types of seeds will complement gardening instructions from the workbook.
+
+* AR-feature: Some pages from the workbook will have a character at the top that can be scanned through our AR mobile app and the kids will be able to see real-life informative videos. These videos represent “unlockable items”, that can only be activated by coloring the corresponding workbook pages completely before scanning. 
+
+The following image shows each page of the workbook in detail:
+
+### 8.2 Submission Materials
+In order to get ready for the competition we had to develop 3 products: An extended abstract, a poster and a video.
+For each of these materials we had to follow certain requirements and specifications. I was in charge of writing the paper and Mackenzie was responsible for making the poster and video; Amanda helped us with the graphics and designs. 
+
 * Extended Abstract
 * Video
 * Poster  
