@@ -375,7 +375,7 @@ After these rounds of user testing, the two main functionalities that we added i
 </p>
 
 <p align="center">
-<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Making%20Stickers%20-%20Project3.jpg.jpg" width="400" height="400" />
+<img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Making%20Stickers%20-%20Project3.jpg" width="400" height="400" />
 </p>
 
 Finally, we decided that our kit will include the following materials:
