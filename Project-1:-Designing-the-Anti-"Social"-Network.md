@@ -392,9 +392,12 @@ The following image shows each page of the workbook in detail:
 
 ### 8.2 Submission Materials
 In order to get ready for the competition we had to develop 3 products: An extended abstract, a poster and a video.
-For each of these materials we had to follow certain requirements and specifications. I was in charge of writing the paper and Mackenzie was responsible for making the poster and video; Amanda helped us with the graphics and designs. 
+Each of these materials had certain requirements and specifications to follow. I was in charge of writing the paper and Mackenzie was responsible for making the poster and video; Amanda helped us with the graphics and designs. 
 
-* Extended Abstract
+* Extended Abstract:
+In order to fulfill the format requirements for the paper, we used [Overleaf](https://www.overleaf.com). It was the first time I was using this tool and I found it extremely useful; however, I thought that the best way to handle the paper was writing it in Google docs and, once it was reviewed and approved by all the team members, I put the content into an Overleaf project. I loved using Overleaf for formatting, the only issue I found was that there was too many versions of the template that SIGCHI requires, so this might be confusing and maybe it could lead us to use the wrong template.   
+
+[Link to Extended Abstract - Education KItchen](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/ExtendedAbstract-EducationKitchen.pdf)
 * Video
 * Poster  
 
