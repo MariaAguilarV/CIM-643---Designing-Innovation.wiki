@@ -366,9 +366,9 @@ The first step was refining our idea of the kit's content including the feedback
 
 For initial user testing, a five-year-old child and her parent used a prototype of the kit that involved coloring pages and recipes. The child was excited to see that one of the recipes was pizza, to the point of being distracted from the other workbook pages. 
 
-The second round of user testing involved the additional stakeholders of a kindergarten teacher and a nanny. This time we added a new interactive element to the recipe section where a child “follows along” with the real-life recipe by creating recipes with stickers of ingredients. The nanny was supportive of this addition and enjoyed the prospects of a child being able to interactive with the workbook without a needed augmented reality component. The teacher pointed out the lack of a nutrition page in the book, which is key in tying together healthy eating with fresh produce. This page was added in the form of a “Let’s Play!” page, which features a word search. During this round of user testing, AR focus was changed to incorporate informative videos that tie Tom the Tomato with real life scenarios.  
+The second round of user testing involved the additional stakeholders of a kindergarten teacher and a nanny. This time we added a new interactive element to the recipe section where a child “follows along” with the real-life recipe by creating recipes with stickers of ingredients. The nanny was supportive of this addition and enjoyed the prospects of a child being able to interactive with the workbook without a needed augmented reality component. The teacher pointed out the lack of a nutrition page in the book, she thought that this is a key in tying together healthy eating with fresh produce. This page was added in the form of a “Let’s Play!” page, which features a word search. During this round of user testing, AR focus was changed to incorporate informative videos that tie Tom the Tomato with real life scenarios.  
 
-After these rounds of user testing, the two main functionalities that we added in the workbook where the interactive recipes and the word search activity to teach nutrition facts in a fun way. 
+After these rounds of user testing, the two main functionalities that we added in the workbook where the interactive recipes, and the word search activity aimed at teaching nutrition facts in a fun way.
 
 <p align="center">
 <img src = "https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/Making%20Stickers%20-%20Project3.jpg" width="400" height="400" />
@@ -384,7 +384,7 @@ Finally, we decided that our kit will include the following materials:
 
 * Gardening elements: A pot, soil and various types of seeds will complement gardening instructions from the workbook.
 
-* AR-feature: Some pages from the workbook will have a character at the top that can be scanned through our AR mobile app and the kids will be able to see real-life informative videos. These videos represent “unlockable items”, that can only be activated by coloring the corresponding workbook pages completely before scanning. 
+* AR-feature: Some pages from the workbook will have a character at the top that can be scanned through our AR mobile app and the kids will be able to see real-life informative videos. These videos represent “unlockable items” that can only be activated by coloring the corresponding workbook pages completely before scanning. 
 
 The following image shows each page of the workbook in detail:
 
@@ -395,8 +395,8 @@ In order to get ready for the competition we had to develop 3 products: An exten
 Each of these materials had certain requirements and specifications to follow. I was in charge of writing the paper and Mackenzie was responsible for making the poster and video; Amanda helped us with the graphics and designs. 
 
 * Extended Abstract:
-In order to fulfill the format requirements for the paper, we used [Overleaf](https://www.overleaf.com). It was the first time I was using this tool and I found it extremely useful; however, I thought that the best way to handle the paper was writing it in Google docs and, once it was reviewed and approved by all the team members, I put the content into an Overleaf project. I loved using Overleaf for formatting, the only issue I found was that there was too many versions of the template that SIGCHI requires, so this might be confusing and maybe it could lead us to use the wrong template.
-Overall the paper containg all our design process from the ideation stage until the feedback we received in the last class from Professor Lien and her special guest Rebekah Monson. <br>
+In order to fulfill the format requirements for the paper, we used [Overleaf](https://www.overleaf.com). It was the first time I was using this tool and I found it extremely useful; however, I thought that the best way to handle the paper was writing it in Google docs and, once it was reviewed and approved by all the team members, I put the content into an Overleaf project. I loved using Overleaf for formatting, the only issue I found were that there was too many versions of the template that SIGCHI requires, so this might be confusing and maybe it could lead us to use the wrong template.
+Overall the paper contains all our design process from the ideation stage until the feedback we received in the last class from Professor Lien and her special guest Rebekah Monson. <br>
 
 [Link to Extended Abstract - Education Kitchen](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/ExtendedAbstract-EducationKitchen.pdf)
 
