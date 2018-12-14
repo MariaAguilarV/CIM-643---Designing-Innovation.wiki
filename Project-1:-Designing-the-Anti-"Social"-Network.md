@@ -397,7 +397,12 @@ Each of these materials had certain requirements and specifications to follow. I
 * Extended Abstract:
 In order to fulfill the format requirements for the paper, we used [Overleaf](https://www.overleaf.com). It was the first time I was using this tool and I found it extremely useful; however, I thought that the best way to handle the paper was writing it in Google docs and, once it was reviewed and approved by all the team members, I put the content into an Overleaf project. I loved using Overleaf for formatting, the only issue I found was that there was too many versions of the template that SIGCHI requires, so this might be confusing and maybe it could lead us to use the wrong template.   
 
-[Link to Extended Abstract - Education KItchen](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/ExtendedAbstract-EducationKitchen.pdf)
-* Video
+[Link to Extended Abstract - Education Kitchen](https://github.com/MariaAguilarV/CIM-643---Designing-Innovation/blob/master/ExtendedAbstract-EducationKitchen.pdf)
+
+* Video:
+Mackenzie used [Wondershare Filmora](https://filmora.wondershare.com/) to make the video. She did an amazing job! Also we thought that it would be nice to include our cute little tester in our video. 
+
+[Link to video - Education Kitchen](https://vimeo.com/305978580)
+
 * Poster  
 
